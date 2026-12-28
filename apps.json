@@ -29,6 +29,72 @@
   ],
   "apps": [
     {
+      "id": "e2e-test",
+      "name": "تطبيق اختبار مؤقت",
+      "tagline": "ده إدخال اختبار بيتشال بعد دقايق",
+      "description": "إدخال اختبار للتحقق من الترتيب والتمييز والإصدارات المتعددة.",
+      "category": "tools",
+      "icon": "icon-rahatbal.png",
+      "order": 0,
+      "featured": true,
+      "version": "9.1",
+      "versionCode": 91,
+      "sizeLabel": "181 كيلوبايت",
+      "sizeBytes": 185510,
+      "sha256": "efcbd935",
+      "updated": "2026-12-20",
+      "minAndroid": "8.0",
+      "package": "com.test.e2e",
+      "features": [
+        "خاصية تجريبية واحدة"
+      ],
+      "permissions": [
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "اختبار"
+        }
+      ],
+      "changelog": [
+        {
+          "version": "9.1",
+          "date": "2026-12-20",
+          "notes": [
+            "إصدار اختبار"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+        "fileName": "rahatbal-1.1.apk"
+      },
+      "versions": [
+        {
+          "version": "9.1",
+          "tag": "rahatbal-v1.1",
+          "sizeBytes": 185510,
+          "sizeLabel": "181 كيلوبايت",
+          "sha256": "efcbd935",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+          "fileName": "rahatbal-1.1.apk",
+          "date": "2026-12-20",
+          "minAndroid": "8.0"
+        },
+        {
+          "version": "9.0",
+          "tag": "trillion-v1.0",
+          "sizeBytes": 119672,
+          "sizeLabel": "117 كيلوبايت",
+          "sha256": "781bbdd7",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+          "fileName": "trillion-1.0.apk",
+          "date": "2026-12-10",
+          "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
       "id": "dirbadr",
       "name": "درع البدر",
       "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
