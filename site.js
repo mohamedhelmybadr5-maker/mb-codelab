@@ -513,9 +513,7 @@
 
       var url = appDownload(app);
       var cta = el('div', { className: 'detail-cta' }, [downloadButton(app, true)]);
-      if (url && app.sizeBytes) {
-        cta.appendChild(el('small', { text: app.sizeLabel + ' · أندرويد ' + (app.minAndroid || '8') + '+' }));
-      } else {
+      if (!url) {
         cta.appendChild(el('small', { text: 'لسه مش منشور للتحميل' }));
       }
 
