@@ -7,6 +7,10 @@
   },
   "categories": [
     {
+      "id": "islamic",
+      "label": "إسلاميات"
+    },
+    {
       "id": "security",
       "label": "أمان"
     },
@@ -31,8 +35,8 @@
     {
       "id": "badoura",
       "name": "بدورة",
-      "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
-      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٨٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٨٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
       "category": "games",
       "icon": "icon-badoura.png",
       "version": "1.0",
@@ -72,7 +76,7 @@
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/badoura-v1.0\/badoura-1.0.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
         "fileName": "badoura-1.0.apk"
       },
       "screenshots": [],
@@ -85,7 +89,7 @@
           "sizeBytes": 3558047,
           "sizeLabel": "3.4 ميجابايت",
           "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/badoura-v1.0\/badoura-1.0.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
           "fileName": "badoura-1.0.apk",
           "date": "2026-12-27",
           "minAndroid": "5.0"
@@ -95,7 +99,7 @@
     {
       "id": "dirbadr",
       "name": "درع البدر",
-      "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
+      "tagline": "فحص فيروسات وتنظيف للجهاز — بدون إنترنت",
       "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
       "category": "security",
       "icon": "icon-dirbadr.png",
@@ -203,7 +207,7 @@
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/dirbadr-v1.0.0\/dirbadr-1.0.0.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
         "fileName": "dirbadr-1.0.0.apk"
       },
       "screenshots": [],
@@ -216,7 +220,7 @@
           "sizeBytes": 13702622,
           "sizeLabel": "13.1 ميجابايت",
           "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/dirbadr-v1.0.0\/dirbadr-1.0.0.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
           "fileName": "dirbadr-1.0.0.apk",
           "date": "2026-12-28",
           "minAndroid": "8.0"
@@ -226,7 +230,7 @@
     {
       "id": "trillion",
       "name": "من سيربح الترليون",
-      "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
+      "tagline": "مسابقة عربية من ٢٦٦ سؤال وسلّم جوائز",
       "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
       "category": "quiz",
       "icon": "icon-trillion.png",
@@ -258,7 +262,7 @@
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/trillion-v1.0\/trillion-1.0.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
         "fileName": "trillion-1.0.apk"
       },
       "screenshots": [],
@@ -271,7 +275,7 @@
           "sizeBytes": 119672,
           "sizeLabel": "117 كيلوبايت",
           "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/trillion-v1.0\/trillion-1.0.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
           "fileName": "trillion-1.0.apk",
           "date": "2026-12-26",
           "minAndroid": "5.0"
@@ -309,7 +313,7 @@
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/rahatbal-v1.1\/rahatbal-1.1.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
         "fileName": "rahatbal-1.1.apk"
       },
       "screenshots": [],
@@ -322,7 +326,7 @@
           "sizeBytes": 185510,
           "sizeLabel": "181 كيلوبايت",
           "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/rahatbal-v1.1\/rahatbal-1.1.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
           "fileName": "rahatbal-1.1.apk",
           "date": "null",
           "minAndroid": "5.0"
@@ -332,7 +336,7 @@
     {
       "id": "daftar",
       "name": "دفتر المحل",
-      "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
+      "tagline": "حسابات محل بدون إنترنت — وبياناتك مشفرة",
       "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
       "category": "tools",
       "icon": "icon-daftar.png",
@@ -397,7 +401,7 @@
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/daftar-v1.0.0\/dafr-el-mahall-1.0.0.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
         "fileName": "dafr-el-mahall-1.0.0.apk"
       },
       "screenshots": [],
@@ -410,7 +414,7 @@
           "sizeBytes": 36203539,
           "sizeLabel": "34.5 ميجابايت",
           "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/daftar-v1.0.0\/dafr-el-mahall-1.0.0.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
           "fileName": "dafr-el-mahall-1.0.0.apk",
           "date": "2026-12-28",
           "minAndroid": "7.0"
@@ -420,9 +424,9 @@
     {
       "id": "albader",
       "name": "البدر",
-      "tagline": "تطبيق أمان عربي",
-      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
-      "category": "security",
+      "tagline": "مصحف كامل بالتفسير والأذكار والأحاديث ومواقيت الصلاة",
+      "description": "«البدر» مصحف كامل: قراءة وتلاوة، تفسير ميسّر، أذكار وأدعية، صحيح البخاري ومسلم والأربعين النووية، ومواقيت الصلاة.",
+      "category": "islamic",
       "icon": "icon-albader.png",
       "package": "com.mohamedbadr.albader",
       "minAndroid": "8.0",
@@ -487,14 +491,14 @@
           "sizeBytes": 28095470,
           "sizeLabel": "26.8 ميجابايت",
           "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/albader-v1.2.0\/upload-1798489852035-base.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
           "fileName": "upload-1798489852035-base.apk",
           "date": "2026-12-28",
           "minAndroid": "8.0"
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/albader-v1.2.0\/upload-1798489852035-base.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
         "fileName": "upload-1798489852035-base.apk"
       }
     }
