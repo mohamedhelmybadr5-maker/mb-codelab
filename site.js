@@ -6,6 +6,14 @@
   var MAX_APK_BYTES = 200 * 1024 * 1024;
 
   /* ---------- tiny DOM helpers (text only, never HTML from data) ---------- */
+  /* data written by the uploader can contain the literal string "null" */
+  function clean(v) {
+    if (v === null || v === undefined) { return ''; }
+    var s = String(v).trim();
+    if (s === 'null' || s === 'undefined' || s === 'NaN') { return ''; }
+    return s;
+  }
+
   function el(tag, opts, kids) {
     var n = document.createElement(tag);
     opts = opts || {};
@@ -472,8 +480,9 @@
 
   /* ---------- page: app detail ---------- */
   function specRow(label, value) {
-    if (value === null || value === undefined || value === '') { return null; }
-    return el('div', {}, [el('dt', { text: label }), el('dd', { text: value })]);
+    var v = clean(value);
+    if (v === '') { return null; }
+    return el('div', {}, [el('dt', { text: label }), el('dd', { text: v })]);
   }
 
   function initApp() {
@@ -587,17 +596,22 @@
         ]));
       }
 
-      if ((app.changelog || []).length) {
+      var logItems = (app.changelog || []).filter(function (c) {
+        return clean(c.version) !== '' && ((c.notes || []).filter(function (n) { return clean(n) !== ''; }).length > 0 || clean(c.date) !== '');
+      });
+      if (logItems.length) {
         var tl = el('div', { className: 'timeline' });
-        app.changelog.forEach(function (c) {
+        logItems.forEach(function (c) {
           var item = el('div', { className: 'tl-item' });
+          var when = clean(c.date);
           item.appendChild(el('div', { className: 'tl-head' }, [
-            el('strong', { text: 'الإصدار ' + c.version }),
-            c.date ? el('time', { text: c.date }) : null
+            el('strong', { text: 'الإصدار ' + clean(c.version) }),
+            when ? el('time', { text: when }) : null
           ]));
-          if ((c.notes || []).length) {
+          var notes = (c.notes || []).filter(function (n) { return clean(n) !== ''; });
+          if (notes.length) {
             var ul = el('ul');
-            c.notes.forEach(function (n) { ul.appendChild(el('li', { text: n })); });
+            notes.forEach(function (n) { ul.appendChild(el('li', { text: clean(n) })); });
             item.appendChild(ul);
           }
           tl.appendChild(item);
@@ -631,7 +645,7 @@
             v.date ? el('time', { text: v.date }) : null
           ]));
           var per = (window.__mbCounts && v.tag && window.__mbCounts[v.tag] !== undefined) ? window.__mbCounts[v.tag] : null;
-          row.appendChild(el('p', { className: 'tagline', text: (v.sizeLabel || '') + (per === null ? '' : ' · ' + per + ' تحميل') }));
+          row.appendChild(el('p', { className: 'tagline', text: [clean(v.sizeLabel), per === null ? '' : per + ' تحميل', clean(v.date)].filter(function (s) { return s; }).join(' · ') }));
           row.appendChild(el('a', {
             className: 'btn btn-ghost',
             text: 'تحميل ' + v.version,
@@ -667,7 +681,7 @@
 
       var note = el('div', { className: 'note' }, [
         svg(ICONS.warn),
-        el('p', { text: 'التطبيق بيتثبّت من برّه المتجر، فهيظهر تحذير «تثبيت من مصدر غير معروف» — اسمح بيه للتطبيق ده بس.' })
+        el('p', { text: 'التطبيق بيتثبّت من برّه المتجر، فيظهر تحذير «تثبيت من مصدر غير معروف» — اسمح بيه للتطبيق ده بس.' })
       ]);
       right.appendChild(note);
       right.appendChild(el('p', { className: 'panel-note' }, [
