@@ -416,7 +416,9 @@
           "minAndroid": "7.0"
         }
       ]
-    },
+    }
+  ],
+  "hidden": [
     {
       "id": "e2e-admin",
       "name": "تطبيق إدارة اختبار",
@@ -478,6 +480,5 @@
         "fileName": "e2e-admin-1.0.0.apk"
       }
     }
-  ],
-  "hidden": []
+  ]
 }
