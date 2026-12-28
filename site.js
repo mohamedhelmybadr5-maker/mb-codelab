@@ -165,9 +165,10 @@
       else if (kind === 'phone') { href = 'tel:' + val.replace(/[^0-9+]/g, ''); }
       else if (kind === 'telegram') { href = val.indexOf('http') === 0 ? val : 'https://t.me/' + val.replace(/^@/, ''); }
       else if (kind === 'whatsapp') { href = 'https://wa.me/' + val.replace(/[^0-9]/g, ''); }
+      else if (kind === 'facebook') { href = val.indexOf('http') === 0 ? val : 'https://www.facebook.com/' + val.replace(/^@/, ''); }
       else { continue; }
       links[j].setAttribute('href', href);
-      links[j].textContent = val;
+      if (kind !== 'facebook') { links[j].textContent = val; }
       links[j].removeAttribute('hidden');
     }
 
