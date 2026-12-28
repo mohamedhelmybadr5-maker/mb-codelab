@@ -294,7 +294,7 @@
       "sizeLabel": "181 كيلوبايت",
       "sizeBytes": 185510,
       "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
-      "updated": "null",
+      "updated": "2026-12-28",
       "minAndroid": "5.0",
       "package": "com.badr.rahatbal",
       "features": [
@@ -308,7 +308,7 @@
       "changelog": [
         {
           "version": "1.1",
-          "date": "null",
+          "date": "2026-12-28",
           "notes": []
         }
       ],
@@ -328,7 +328,7 @@
           "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
           "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
           "fileName": "rahatbal-1.1.apk",
-          "date": "null",
+          "date": "2026-12-28",
           "minAndroid": "5.0"
         }
       ]
