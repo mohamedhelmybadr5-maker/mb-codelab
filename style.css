@@ -295,3 +295,14 @@ ul{margin:0;padding:0;list-style:none}
 .more-wrap{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:26px}
 .more-wrap[hidden]{display:none}
 .more-hint{color:var(--muted-2);font-size:.82rem}
+
+/* permissions table on small screens: stack rows instead of squeezing columns */
+.perm code{white-space:normal;word-break:break-word;overflow-wrap:anywhere}
+@media (max-width:640px){
+  .perm thead{display:none}
+  .perm,.perm tbody,.perm tr,.perm td{display:block;width:100%}
+  .perm tr{padding:12px 0;border-bottom:1px dashed var(--border)}
+  .perm tr:last-child{border-bottom:0}
+  .perm td{border:0;padding:0 0 6px}
+  .perm td:last-child{padding-bottom:0;color:var(--muted)}
+}
