@@ -555,17 +555,6 @@
           "fileName": "selftest-1.0.apk",
           "date": "2026-12-29",
           "minAndroid": "8.0"
-        },
-        {
-          "version": "1.1",
-          "tag": "selftest-v1.1",
-          "sizeBytes": 119672,
-          "sizeLabel": "117 كيلوبايت",
-          "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
-          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/selftest-v1.1/selftest-1.1.apk",
-          "fileName": "selftest-1.1.apk",
-          "date": "2026-12-29",
-          "minAndroid": "8.0"
         }
       ],
       "download": {
