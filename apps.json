@@ -433,7 +433,7 @@
       "sha256": "d625c38cba484e75fd2b1800af7ae9b663ffbec1d48e5e0f0406aabb44c8cbc4",
       "updated": "2026-12-28",
       "order": 1,
-      "featured": false,
+      "featured": true,
       "features": [
         "ميزة أولى"
       ],
