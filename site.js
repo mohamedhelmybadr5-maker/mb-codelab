@@ -192,6 +192,46 @@
     });
   }
 
+  /* Real download counts, straight from the release assets. Nothing is estimated. */
+  function loadCounts() {
+    return fetch('https://api.github.com/repos/mohamedhelmybadr5-maker/mb-codelab/releases?per_page=100', {
+      credentials: 'omit',
+      headers: { 'Accept': 'application/vnd.github+json' }
+    }).then(function (r) {
+      if (!r.ok) { return null; }
+      return r.json();
+    }).then(function (list) {
+      if (!list || !list.length) { return null; }
+      var map = {};
+      list.forEach(function (rel) {
+        var sum = 0;
+        (rel.assets || []).forEach(function (a) { sum += (a.download_count || 0); });
+        map[rel.tag_name] = sum;
+      });
+      return map;
+    }).catch(function () { return null; });
+  }
+
+  function countFor(counts, app) {
+    if (!counts) { return null; }
+    var total = 0;
+    var seen = false;
+    (app.versions || []).forEach(function (v) {
+      if (v && v.tag && counts[v.tag] !== undefined) { total += counts[v.tag]; seen = true; }
+    });
+    if (!seen && app.download && app.download.url) {
+      var tag = String(app.download.url).split('/releases/download/')[1];
+      tag = tag ? tag.split('/')[0] : '';
+      if (tag && counts[tag] !== undefined) { total += counts[tag]; seen = true; }
+    }
+    return seen ? total : null;
+  }
+
+  function countPill(n) {
+    if (n === null || n === undefined) { return null; }
+    return el('span', { className: 'pill', text: n + ' تحميل', attrs: { title: 'عدد تحميلات حقيقي من عدّاد الاستضافة' } });
+  }
+
   function normalize(s) {
     return String(s === null || s === undefined ? '' : s)
       .toLowerCase()
@@ -278,6 +318,8 @@
     if (app.version) { meta.appendChild(el('span', { className: 'pill', text: 'إصدار ' + app.version })); }
     if (app.sizeLabel) { meta.appendChild(el('span', { className: 'pill', text: app.sizeLabel })); }
     if (app.featured === true) { meta.appendChild(el('span', { className: 'pill accent', text: 'مميز' })); }
+    var c = countPill(countFor(window.__mbCounts || null, app));
+    if (c) { meta.appendChild(c); }
 
     var action = el('div', { className: 'card-action' }, [downloadButton(app, true)]);
 
@@ -315,7 +357,9 @@
     var heroDl = document.getElementById('hero-dl');
     if (!grid) { return; }
     skeletons(grid, 3);
-    loadData().then(function (data) {
+    Promise.all([loadData(), loadCounts()]).then(function (pair) {
+      var data = pair[0];
+      window.__mbCounts = pair[1];
       var apps = sortApps(data.apps || []);
       clear(grid);
       apps.forEach(function (app) { grid.appendChild(appCard(app, data)); });
@@ -408,7 +452,9 @@
       });
     }
 
-    loadData().then(function (d) {
+    Promise.all([loadData(), loadCounts()]).then(function (pair) {
+      var d = pair[0];
+      window.__mbCounts = pair[1];
       data = d;
       buildChips();
       render();
@@ -438,7 +484,9 @@
     var params = new URLSearchParams(window.location.search);
     var id = params.get('id');
 
-    loadData().then(function (data) {
+    Promise.all([loadData(), loadCounts()]).then(function (pair) {
+      var data = pair[0];
+      window.__mbCounts = pair[1];
       var app = null;
       (data.apps || []).forEach(function (a) { if (a.id === id) { app = a; } });
       if (!app) {
@@ -584,7 +632,8 @@
             el('strong', { text: 'الإصدار ' + v.version + (i === 0 ? ' (الأحدث)' : '') }),
             v.date ? el('time', { text: v.date }) : null
           ]));
-          row.appendChild(el('p', { className: 'tagline', text: (v.sizeLabel || '') }));
+          var per = (window.__mbCounts && v.tag && window.__mbCounts[v.tag] !== undefined) ? window.__mbCounts[v.tag] : null;
+          row.appendChild(el('p', { className: 'tagline', text: (v.sizeLabel || '') + (per === null ? '' : ' · ' + per + ' تحميل') }));
           row.appendChild(el('a', {
             className: 'btn btn-ghost',
             text: 'تحميل ' + v.version,
@@ -600,6 +649,7 @@
       var specs = el('dl', { className: 'specs' });
       [
         specRow('الإصدار', app.version),
+        (function () { var n = countFor(window.__mbCounts || null, app); return n === null ? null : specRow('التحميلات', n + ' تحميل'); })(),
         specRow('الحجم', app.sizeLabel),
         specRow('آخر تحديث', app.updated),
         specRow('أقل إصدار أندرويد', app.minAndroid ? app.minAndroid + '+' : null),
