@@ -138,7 +138,10 @@
           ]
         }
       ],
-      "download": null,
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+        "fileName": "dirbadr-1.0.0.apk"
+      },
       "screenshots": []
     },
     {
@@ -184,7 +187,10 @@
           ]
         }
       ],
-      "download": null,
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
       "screenshots": []
     },
     {
