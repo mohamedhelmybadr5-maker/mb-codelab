@@ -362,9 +362,10 @@
       clear(grid);
       apps.forEach(function (app) { grid.appendChild(appCard(app, data)); });
       if (heroDl) {
-        var shield = apps.filter(function (a) { return a.featured === true; })[0] || apps[0];
-        var url = shield ? appDownload(shield) : null;
+        var main = apps.filter(function (a) { return a.id === 'albader'; })[0];
+        var url = main ? appDownload(main) : null;
         if (url) { heroDl.setAttribute('href', url); heroDl.setAttribute('rel', 'noopener noreferrer'); }
+        else { heroDl.hidden = true; }
       }
       observeReveals(grid);
     }).catch(function () {
