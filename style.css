@@ -358,7 +358,7 @@ body.has-dl-bar{padding-bottom:96px}
   .app-card{padding:12px;gap:8px;border-radius:16px}
   .app-card-top{gap:9px;align-items:center}
   .app-icon{width:40px;height:40px;border-radius:12px}
-  .app-card h3{font-size:.9rem;min-height:0;line-height:1.32}
+  .app-card h3{font-size:.9rem;min-height:2.6em;line-height:1.32}
   .app-card .tagline{font-size:.78rem;line-height:1.55;min-height:4.6em;-webkit-line-clamp:3}
   .card-meta{display:none}
   .card-action .btn-dl{padding:8px 8px;border-radius:11px}
