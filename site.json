@@ -16,7 +16,7 @@
     "telegram": "",
     "whatsapp": ""
   },
-  "footer": "نص فوتر اختباري",
+  "footer": "تطبيقات من تطوير محمد بدر، بتتحمّل من GitHub Releases مباشرة.",
   "sections": [
     "hero",
     "latest",
