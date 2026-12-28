@@ -497,64 +497,6 @@
         "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
         "fileName": "upload-1798489852035-base.apk"
       }
-    },
-    {
-      "id": "del-test",
-      "name": "تطبيق حذف اختبار",
-      "tagline": "اختبار حذف",
-      "description": "اختبار",
-      "category": "tools",
-      "icon": "icon-del-test.png",
-      "package": "com.test.del",
-      "minAndroid": "8.0",
-      "version": "1.1",
-      "versionCode": 2,
-      "sizeLabel": "3 كيلوبايت",
-      "sizeBytes": 3004,
-      "sha256": "e1de5249e28189aa1ece4b4b4726f6643709e5b49f0de849c7638a9ff727d06e",
-      "updated": "2026-12-28",
-      "order": 7,
-      "featured": false,
-      "features": [
-        "ميزة"
-      ],
-      "permissions": [
-        {
-          "name": "INTERNET",
-          "label": "الإنترنت",
-          "why": "اختبار"
-        }
-      ],
-      "changelog": [
-        {
-          "version": "1.1",
-          "date": "2026-12-28",
-          "notes": [
-            "اختبار"
-          ]
-        }
-      ],
-      "screenshots": [
-        "shot-del-test-1.png",
-        "shot-del-test-2.png"
-      ],
-      "versions": [
-        {
-          "version": "1.1",
-          "tag": "del-test-v1.1",
-          "sizeBytes": 3004,
-          "sizeLabel": "3 كيلوبايت",
-          "sha256": "e1de5249e28189aa1ece4b4b4726f6643709e5b49f0de849c7638a9ff727d06e",
-          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/del-test-v1.1/del-test-1.1.apk",
-          "fileName": "del-test-1.1.apk",
-          "date": "2026-12-28",
-          "minAndroid": "8.0"
-        }
-      ],
-      "download": {
-        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/del-test-v1.1/del-test-1.1.apk",
-        "fileName": "del-test-1.1.apk"
-      }
     }
   ],
   "hidden": []
