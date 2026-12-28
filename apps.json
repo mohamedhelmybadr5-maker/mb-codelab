@@ -29,40 +29,6 @@
   ],
   "apps": [
     {
-      "id": "test-upload",
-      "name": "تطبيق تجريبي",
-      "tagline": "اختبار رفع من تطبيق الأدمن",
-      "description": "إدخال مؤقت للتأكد إن الرفع بيحدّث الموقع، وهيتشال بعد الاختبار.",
-      "category": "tools",
-      "icon": "icon-test-upload.png",
-      "version": "0.9",
-      "versionCode": 1,
-      "sizeLabel": "5.7 ميجابايت",
-      "sizeBytes": 6003306,
-      "sha256": "3f0d6240bde4f4af94fc8fc924420eed04223248b3f6eaecad8d3269c3d5d855",
-      "updated": "2026-12-28",
-      "minAndroid": "7.0",
-      "package": "com.mohamedbadr.codelab.admin",
-      "features": [
-        "اختبار"
-      ],
-      "permissions": [],
-      "changelog": [
-        {
-          "version": "0.9",
-          "date": "2026-12-28",
-          "notes": [
-            "اختبار"
-          ]
-        }
-      ],
-      "download": {
-        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/test-upload-v0.9/test-upload-0.9.apk",
-        "fileName": "test-upload-0.9.apk"
-      },
-      "screenshots": []
-    },
-    {
       "id": "dirbadr",
       "name": "درع البدر",
       "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
@@ -376,5 +342,6 @@
       },
       "screenshots": []
     }
-  ]
+  ],
+  "hidden": []
 }
