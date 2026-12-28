@@ -118,6 +118,80 @@
       });
   }
 
+  function loadSite() {
+    return fetch('site.json', { credentials: 'omit' })
+      .then(function (r) {
+        if (!r.ok) { throw new Error('HTTP ' + r.status); }
+        return r.json();
+      });
+  }
+
+  /* Site texts come from site.json; every value is written with textContent. */
+  function applySite(site) {
+    if (!site || typeof site !== 'object') { return; }
+    function put(sel, value) {
+      if (typeof value !== 'string' || !value.trim()) { return; }
+      var nodes = document.querySelectorAll(sel);
+      for (var i = 0; i < nodes.length; i++) { nodes[i].textContent = value; }
+    }
+    put('[data-site="site.name"]', site.name);
+    put('[data-site="site.tagline"]', site.tagline);
+    var hero = site.hero || {};
+    put('[data-site="hero.t1"]', hero.t1);
+    put('[data-site="hero.t2"]', hero.t2);
+    put('[data-site="hero.t3"]', hero.t3);
+    put('[data-site="hero.lead"]', hero.lead);
+    put('[data-site="footer.text"]', site.footer);
+
+    var dev = site.developer || {};
+    put('[data-site="dev.name"]', dev.name);
+    put('[data-site="dev.role"]', dev.role);
+    put('[data-site="dev.bio"]', dev.bio);
+    var links = document.querySelectorAll('[data-dev-link]');
+    for (var j = 0; j < links.length; j++) {
+      var kind = links[j].getAttribute('data-dev-link');
+      if (kind === 'github') { continue; }
+      var val = typeof dev[kind] === 'string' ? dev[kind].trim() : '';
+      if (!val) { links[j].setAttribute('hidden', ''); continue; }
+      var href = '';
+      if (kind === 'email') { href = 'mailto:' + val; }
+      else if (kind === 'phone') { href = 'tel:' + val.replace(/[^0-9+]/g, ''); }
+      else if (kind === 'telegram') { href = val.indexOf('http') === 0 ? val : 'https://t.me/' + val.replace(/^@/, ''); }
+      else if (kind === 'whatsapp') { href = 'https://wa.me/' + val.replace(/[^0-9]/g, ''); }
+      else { continue; }
+      links[j].setAttribute('href', href);
+      links[j].textContent = val;
+      links[j].removeAttribute('hidden');
+    }
+
+    var order = site.sections;
+    if (Object.prototype.toString.call(order) === '[object Array]' && order.length) {
+      var nodes = document.querySelectorAll('[data-section]');
+      if (nodes.length) {
+        var parent = nodes[0].parentNode;
+        var byKey = {};
+        for (var k = 0; k < nodes.length; k++) { byKey[nodes[k].getAttribute('data-section')] = nodes[k]; }
+        var placed = [];
+        for (var q = 0; q < order.length; q++) {
+          var node = byKey[order[q]];
+          if (node && placed.indexOf(node) === -1) { placed.push(node); }
+        }
+        for (var m = 0; m < nodes.length; m++) { if (placed.indexOf(nodes[m]) === -1) { placed.push(nodes[m]); } }
+        for (var n = 0; n < placed.length; n++) { parent.appendChild(placed[n]); }
+      }
+    }
+  }
+
+  /* Display order is the owner's order field, then name. */
+  function sortApps(list) {
+    return list.slice().sort(function (a, b) {
+      var ao = typeof a.order === 'number' ? a.order : 1e9;
+      var bo = typeof b.order === 'number' ? b.order : 1e9;
+      if (ao !== bo) { return ao - bo; }
+      return String(a.name || '').localeCompare(String(b.name || ''), 'ar');
+    });
+  }
+
   function normalize(s) {
     return String(s === null || s === undefined ? '' : s)
       .toLowerCase()
@@ -199,6 +273,7 @@
     meta.appendChild(el('span', { className: 'pill accent', text: categoryLabel(data, app.category) }));
     if (app.version) { meta.appendChild(el('span', { className: 'pill', text: 'إصدار ' + app.version })); }
     if (app.sizeLabel) { meta.appendChild(el('span', { className: 'pill', text: app.sizeLabel })); }
+    if (app.featured === true) { meta.appendChild(el('span', { className: 'pill accent', text: 'مميز' })); }
 
     var action = el('div', { className: 'card-action' }, [downloadButton(app, true)]);
 
@@ -237,13 +312,11 @@
     if (!grid) { return; }
     skeletons(grid, 3);
     loadData().then(function (data) {
-      var apps = (data.apps || []).slice().sort(function (a, b) {
-        return String(b.updated || '') > String(a.updated || '') ? 1 : -1;
-      });
+      var apps = sortApps(data.apps || []);
       clear(grid);
       apps.forEach(function (app) { grid.appendChild(appCard(app, data)); });
       if (heroDl) {
-        var shield = apps.filter(function (a) { return a.id === 'dirbadr'; })[0];
+        var shield = apps.filter(function (a) { return a.featured === true; })[0] || apps[0];
         var url = shield ? appDownload(shield) : null;
         if (url) { heroDl.setAttribute('href', url); heroDl.setAttribute('rel', 'noopener noreferrer'); }
       }
@@ -273,7 +346,8 @@
 
     function render() {
       var q = normalize(input ? input.value : '');
-      var list = (data.apps || []).filter(function (app) {
+      var all = sortApps(data.apps || []);
+      var list = all.filter(function (app) {
         if (active !== 'all' && app.category !== active) { return false; }
         if (!q) { return true; }
         var hay = [app.name, app.tagline, app.description, (app.features || []).join(' '), categoryLabel(data, app.category)].join(' ');
@@ -285,7 +359,7 @@
       } else {
         list.slice(0, shown).forEach(function (app) { grid.appendChild(appCard(app, data)); });
       }
-      if (count) { count.textContent = list.length + ' من ' + (data.apps || []).length + ' تطبيق'; }
+      if (count) { count.textContent = list.length + ' من ' + all.length + ' تطبيق'; }
       if (moreWrap && moreBtn && moreHint) {
         var rest = Math.max(0, list.length - shown);
         if (rest > 0) {
@@ -480,6 +554,30 @@
         ]));
       }
 
+      var vers = Array.isArray(app.versions) ? app.versions.filter(function (v) {
+        return v && safeApkUrl(v.url);
+      }) : [];
+      if (vers.length > 1) {
+        var vlist = el('div', { className: 'timeline' });
+        vers.forEach(function (v, i) {
+          var row = el('div', { className: 'tl-item' });
+          row.appendChild(el('div', { className: 'tl-head' }, [
+            el('strong', { text: 'الإصدار ' + v.version + (i === 0 ? ' (الأحدث)' : '') }),
+            v.date ? el('time', { text: v.date }) : null
+          ]));
+          row.appendChild(el('p', { className: 'tagline', text: (v.sizeLabel || '') }));
+          row.appendChild(el('a', {
+            className: 'btn btn-ghost',
+            text: 'تحميل ' + v.version,
+            attrs: { href: safeApkUrl(v.url), rel: 'noopener noreferrer', download: v.fileName || '' }
+          }));
+          vlist.appendChild(row);
+        });
+        left.appendChild(el('section', { className: 'panel reveal' }, [
+          el('h2', {}, [svg(ICONS.download), document.createTextNode('كل الإصدارات')]), vlist
+        ]));
+      }
+
       var specs = el('dl', { className: 'specs' });
       [
         specRow('الإصدار', app.version),
@@ -533,6 +631,7 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     wireNav();
+    loadSite().then(applySite).catch(function () { /* the page keeps its own defaults */ });
     observeReveals(document);
     initHome();
     initApps();
