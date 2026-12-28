@@ -1,0 +1,14 @@
+# Secrets — never commit these
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+local.properties
+.env
+.env.*
+secrets.properties
+*.apk
+*.aab
+!*.apk.txt
