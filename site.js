@@ -111,7 +111,7 @@
 
   /* ---------- data ---------- */
   function loadData() {
-    return fetch('apps.json', { credentials: 'omit' })
+    return fetch('apps.json', { credentials: 'omit', cache: 'no-cache' })
       .then(function (r) {
         if (!r.ok) { throw new Error('HTTP ' + r.status); }
         return r.json();
@@ -119,7 +119,7 @@
   }
 
   function loadSite() {
-    return fetch('site.json', { credentials: 'omit' })
+    return fetch('site.json', { credentials: 'omit', cache: 'no-cache' })
       .then(function (r) {
         if (!r.ok) { throw new Error('HTTP ' + r.status); }
         return r.json();
