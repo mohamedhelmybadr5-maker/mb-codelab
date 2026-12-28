@@ -248,10 +248,14 @@
   function downloadButton(app, block) {
     var url = appDownload(app);
     if (url) {
+      var meta = [app.sizeLabel, app.version ? 'إصدار ' + app.version : ''].filter(Boolean).join(' · ');
       return el('a', {
-        className: 'btn btn-primary' + (block ? ' btn-block' : ''),
-        attrs: { href: url, rel: 'noopener noreferrer', download: app.download.fileName || '' }
-      }, [svg(ICONS.download), document.createTextNode('تحميل APK')]);
+        className: 'btn btn-primary btn-dl' + (block ? ' btn-block' : ''),
+        attrs: { href: url, rel: 'noopener noreferrer', download: app.download.fileName || '', 'aria-label': 'تحميل ' + app.name + ' APK' }
+      }, [
+        el('span', { className: 'btn-dl-main' }, [svg(ICONS.download), document.createTextNode('تحميل APK')]),
+        meta ? el('small', { text: meta }) : null
+      ]);
     }
     return el('span', {
       className: 'pill soon' + (block ? ' pill-block' : ''),
@@ -474,6 +478,18 @@
         cta
       ]);
       host.appendChild(hero);
+
+      if (url) {
+        var bar = el('div', { className: 'dl-bar' }, [
+          el('div', { className: 'dl-bar-text' }, [
+            el('strong', { text: app.name }),
+            el('span', { text: (app.sizeLabel || '') + (app.version ? ' · إصدار ' + app.version : '') })
+          ]),
+          downloadButton(app, false)
+        ]);
+        document.body.appendChild(bar);
+        document.body.classList.add('has-dl-bar');
+      }
 
       var main = el('div', { className: 'split' });
       var left = el('div', {});
