@@ -362,7 +362,7 @@
       window.__mbCounts = pair[1];
       var apps = sortApps(data.apps || []);
       clear(grid);
-      apps.forEach(function (app) { grid.appendChild(appCard(app, data)); });
+      apps.slice(0, 4).forEach(function (app) { grid.appendChild(appCard(app, data)); });
       if (heroDl) {
         var shield = apps.filter(function (a) { return a.featured === true; })[0] || apps[0];
         var url = shield ? appDownload(shield) : null;
