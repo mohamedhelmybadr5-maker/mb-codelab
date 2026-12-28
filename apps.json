@@ -507,7 +507,7 @@
       "icon": "icon-e2e-admin.png",
       "package": "com.test.admin",
       "minAndroid": "8.0",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "versionCode": 2,
       "sizeLabel": "2.0 كيلوبايت",
       "sizeBytes": 2004,
@@ -543,6 +543,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.1",
+          "tag": "e2e-admin-v1.0.1",
+          "sizeBytes": 2004,
+          "sizeLabel": "2.0 كيلوبايت",
+          "sha256": "5785d6e409e434d41b47f18f148e9401b84c013410b4dc4ec2fe9913fb9b617a",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/e2e-admin-v1.0.1/e2e-admin-1.0.1.apk",
+          "fileName": "e2e-admin-1.0.1.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        },
+        {
           "version": "1.0.0",
           "tag": "e2e-admin-v1.0.0",
           "sizeBytes": 2004,
@@ -555,8 +566,8 @@
         }
       ],
       "download": {
-        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/e2e-admin-v1.0.0/e2e-admin-1.0.0.apk",
-        "fileName": "e2e-admin-1.0.0.apk"
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/e2e-admin-v1.0.1/e2e-admin-1.0.1.apk",
+        "fileName": "e2e-admin-1.0.1.apk"
       }
     }
   ],
