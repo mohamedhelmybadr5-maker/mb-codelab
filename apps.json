@@ -267,7 +267,7 @@
    },
    "screenshots": [],
    "order": 3,
-   "featured": true,
+   "featured": false,
    "versions": [
     {
      "version": "1.0",
