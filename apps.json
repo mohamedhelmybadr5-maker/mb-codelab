@@ -275,24 +275,71 @@
       "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
       "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
       "category": "tools",
-      "icon": null,
-      "version": null,
-      "versionCode": null,
-      "sizeLabel": null,
-      "sizeBytes": null,
-      "sha256": null,
-      "updated": null,
-      "minAndroid": null,
-      "package": null,
+      "icon": "icon-daftar.png",
+      "version": "1.0.0",
+      "versionCode": 2003,
+      "sizeLabel": "34.5 ميجابايت",
+      "sizeBytes": 36203539,
+      "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+      "updated": "2026-12-28",
+      "minAndroid": "7.0",
+      "package": "com.mohamedbadr.dafr_el_mahall",
       "features": [
         "بيع وشراء ومخزون وتقارير.",
         "بيانات مشفرة محفوظة على الجهاز، بدون سيرفر.",
         "واجهة فاتحة وداكنة.",
         "تفعيل لكل جهاز بمفتاح خاص."
       ],
-      "permissions": null,
-      "changelog": [],
-      "download": null,
+      "permissions": [
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "قراءة باركود المنتجات بالكاميرا."
+        },
+        {
+          "name": "BLUETOOTH",
+          "label": "بلوتوث",
+          "why": "طباعة الفواتير على طابعة بلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_ADMIN",
+          "label": "إدارة البلوتوث",
+          "why": "الاتصال بطابعة البلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_CONNECT",
+          "label": "الاتصال بأجهزة بلوتوث",
+          "why": "إرسال الفاتورة للطابعة."
+        },
+        {
+          "name": "BLUETOOTH_SCAN",
+          "label": "البحث عن أجهزة بلوتوث",
+          "why": "اختيار الطابعة من قائمة الأجهزة القريبة."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق؛ الحسابات والبيانات كلها على الجهاز، والتطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول على الموقع: بيع وشراء ومخزون وتقارير، وبيانات مشفرة على الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+        "fileName": "dafr-el-mahall-1.0.0.apk"
+      },
       "screenshots": []
     }
   ]
