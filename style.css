@@ -290,3 +290,8 @@ ul{margin:0;padding:0;list-style:none}
 .card-action .pill.soon{background:transparent;border:1px dashed color-mix(in srgb,var(--warn) 45%,transparent);
   color:var(--warn);padding:9px 12px;font-weight:700;letter-spacing:.02em}
 .detail-cta .pill.soon{width:100%;justify-content:center;display:flex;padding:11px 12px;border-radius:13px}
+
+/* load more */
+.more-wrap{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:26px}
+.more-wrap[hidden]{display:none}
+.more-hint{color:var(--muted-2);font-size:.82rem}

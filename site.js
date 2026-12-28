@@ -261,8 +261,13 @@
     var chipsBox = document.getElementById('chips');
     var input = document.getElementById('search');
     var count = document.getElementById('result-count');
+    var moreWrap = document.getElementById('more-wrap');
+    var moreBtn = document.getElementById('more-btn');
+    var moreHint = document.getElementById('more-hint');
     var data = null;
     var active = 'all';
+    var PAGE = 12;
+    var shown = PAGE;
 
     skeletons(grid, 4);
 
@@ -278,9 +283,20 @@
       if (!list.length) {
         grid.appendChild(el('div', { className: 'empty' }, [el('p', { text: 'مفيش تطبيق بالاسم ده. جرّب كلمة تانية أو اختار «الكل».' })]));
       } else {
-        list.forEach(function (app) { grid.appendChild(appCard(app, data)); });
+        list.slice(0, shown).forEach(function (app) { grid.appendChild(appCard(app, data)); });
       }
       if (count) { count.textContent = list.length + ' من ' + (data.apps || []).length + ' تطبيق'; }
+      if (moreWrap && moreBtn && moreHint) {
+        var rest = Math.max(0, list.length - shown);
+        if (rest > 0) {
+          moreWrap.removeAttribute('hidden');
+          moreBtn.textContent = 'حمّل المزيد (' + rest + ')';
+          moreHint.textContent = 'بيظهر ' + Math.min(shown, list.length) + ' من ' + list.length;
+        } else {
+          moreWrap.setAttribute('hidden', '');
+          moreHint.textContent = '';
+        }
+      }
       observeReveals(grid);
     }
 
@@ -299,9 +315,17 @@
         var btn = e.target.closest ? e.target.closest('.chip') : null;
         if (!btn) { return; }
         active = btn.getAttribute('data-cat') || 'all';
+        shown = PAGE;
         Array.prototype.forEach.call(chipsBox.querySelectorAll('.chip'), function (c) {
           c.setAttribute('aria-pressed', c === btn ? 'true' : 'false');
         });
+        render();
+      });
+    }
+
+    if (moreBtn) {
+      moreBtn.addEventListener('click', function () {
+        shown += PAGE;
         render();
       });
     }
@@ -314,6 +338,7 @@
         var t = null;
         input.addEventListener('input', function () {
           window.clearTimeout(t);
+          shown = PAGE;
           t = window.setTimeout(render, 120);
         });
       }
