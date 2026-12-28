@@ -404,3 +404,9 @@ body.has-dl-bar{padding-bottom:96px}
   .app-card{padding:16px}
   .app-card .tagline{font-size:.98rem;min-height:3.2em}
 }
+
+/* four across on wide screens so no lonely card is left behind */
+@media(min-width:1024px){
+  .app-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .app-card .tagline{min-height:3.5em}
+}
