@@ -501,7 +501,7 @@
     {
       "id": "e2e-admin",
       "name": "تطبيق إدارة اختبار",
-      "tagline": "اختبار المسارات",
+      "tagline": "وصف معدّل",
       "description": "اختبار",
       "category": "tools",
       "icon": "icon-e2e-admin.png",
@@ -516,13 +516,19 @@
       "order": 7,
       "featured": false,
       "features": [
-        "ميزة أولى"
+        "ميزة أولى",
+        "ميزة تانية"
       ],
       "permissions": [
         {
           "name": "INTERNET",
           "label": "الإنترنت",
           "why": "اختبار"
+        },
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "تصوير"
         }
       ],
       "changelog": [
