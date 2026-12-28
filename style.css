@@ -306,3 +306,8 @@ ul{margin:0;padding:0;list-style:none}
   .perm td{border:0;padding:0 0 6px}
   .perm td:last-child{padding-bottom:0;color:var(--muted)}
 }
+
+/* keep tables from widening the layout on narrow screens */
+.perm{table-layout:fixed;width:100%}
+.perm th:first-child,.perm td:first-child{width:40%}
+.perm td,.perm th{overflow-wrap:anywhere}
