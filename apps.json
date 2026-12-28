@@ -468,17 +468,6 @@
           "fileName": "del-test-1.1.apk",
           "date": "2026-12-28",
           "minAndroid": "8.0"
-        },
-        {
-          "version": "1.0",
-          "tag": "del-test-v1.0",
-          "sizeBytes": 3004,
-          "sizeLabel": "3 كيلوبايت",
-          "sha256": "72327dc8069e32acffa4eaddb55e5a876d308c96ea5e743f792325c2cfe7afdd",
-          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/del-test-v1.0/del-test-1.0.apk",
-          "fileName": "del-test-1.0.apk",
-          "date": "2026-12-28",
-          "minAndroid": "8.0"
         }
       ],
       "download": {
