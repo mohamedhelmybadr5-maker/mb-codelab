@@ -375,3 +375,32 @@ body.has-dl-bar{padding-bottom:96px}
 .safety-item svg{width:26px;height:26px;flex:0 0 auto;color:var(--accent)}
 .safety-item h3{margin:0 0 2px;font-size:15px}
 .safety-item p{margin:0;font-size:13.5px;color:var(--muted)}
+
+/* ---- rhythm & order pass ---- */
+.section{padding:clamp(26px,4vw,52px) 0}
+.section-head{align-items:center;margin-bottom:18px}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.75rem)}
+.hero{padding:clamp(26px,5vw,64px) 0 clamp(18px,3vw,34px)}
+.hero-grid{gap:clamp(14px,3vw,40px)}
+.hero-actions{margin-bottom:18px}
+.hero-facts{gap:8px 18px;font-size:.86rem}
+.hero-art{min-height:0}
+.hero-art .ring{width:min(300px,72vw)}
+.hero-icon{width:clamp(132px,30vw,200px)}
+.app-grid{gap:14px}
+.app-card{gap:12px;padding:18px}
+.app-card h3{font-size:1.06rem;margin-bottom:2px}
+.app-card .tagline{font-size:1rem;line-height:1.7;color:var(--text);opacity:.82;min-height:3.4em}
+.card-meta{gap:6px}
+.card-action{margin-top:2px}
+@media(max-width:719px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1;margin-bottom:6px}
+  .hero-art .ring{width:min(210px,54vw)}
+  .hero-icon{width:clamp(104px,26vw,140px);border-radius:26%}
+  .hero h1{font-size:clamp(1.65rem,7.4vw,2.2rem)}
+  .hero .lead{font-size:.95rem;margin-bottom:16px}
+  .section-head{margin-bottom:14px}
+  .app-card{padding:16px}
+  .app-card .tagline{font-size:.98rem;min-height:3.2em}
+}

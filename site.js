@@ -315,8 +315,6 @@
     ]);
     var meta = el('div', { className: 'card-meta' });
     meta.appendChild(el('span', { className: 'pill accent', text: categoryLabel(data, app.category) }));
-    if (app.version) { meta.appendChild(el('span', { className: 'pill', text: 'إصدار ' + app.version })); }
-    if (app.sizeLabel) { meta.appendChild(el('span', { className: 'pill', text: app.sizeLabel })); }
     if (app.featured === true) { meta.appendChild(el('span', { className: 'pill accent', text: 'مميز' })); }
     var c = countPill(countFor(window.__mbCounts || null, app));
     if (c) { meta.appendChild(c); }
