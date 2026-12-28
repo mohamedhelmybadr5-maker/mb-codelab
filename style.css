@@ -311,3 +311,10 @@ ul{margin:0;padding:0;list-style:none}
 .perm{table-layout:fixed;width:100%}
 .perm th:first-child,.perm td:first-child{width:40%}
 .perm td,.perm th{overflow-wrap:anywhere}
+
+/* permissions: no mid-word breaks; full width when stacked on mobile */
+.perm td,.perm th{overflow-wrap:break-word}
+.perm code{overflow-wrap:break-word}
+@media (max-width:640px){
+  .perm th:first-child,.perm td:first-child{width:auto}
+}
