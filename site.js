@@ -485,7 +485,10 @@
             el('strong', { text: app.name }),
             el('span', { text: (app.sizeLabel || '') + (app.version ? ' · إصدار ' + app.version : '') })
           ]),
-          downloadButton(app, false)
+          el('a', {
+            className: 'btn btn-primary',
+            attrs: { href: url, rel: 'noopener noreferrer', download: app.download.fileName || '', 'aria-label': 'تحميل ' + app.name }
+          }, [svg(ICONS.download), document.createTextNode('تحميل')])
         ]);
         document.body.appendChild(bar);
         document.body.classList.add('has-dl-bar');
