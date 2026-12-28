@@ -497,9 +497,7 @@
         "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
         "fileName": "upload-1798489852035-base.apk"
       }
-    }
-  ],
-  "hidden": [
+    },
     {
       "id": "e2e-admin",
       "name": "تطبيق إدارة اختبار",
@@ -561,5 +559,6 @@
         "fileName": "e2e-admin-1.0.0.apk"
       }
     }
-  ]
+  ],
+  "hidden": []
 }
