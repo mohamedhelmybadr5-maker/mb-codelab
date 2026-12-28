@@ -318,3 +318,35 @@ ul{margin:0;padding:0;list-style:none}
 @media (max-width:640px){
   .perm th:first-child,.perm td:first-child{width:auto}
 }
+
+/* ===== anti-shake pass =====
+   1) no infinite motion anywhere (the rotating hero ring was the horizontal wobble)
+   2) the page glow is painted by the document, not a fixed composited layer
+   3) the skip link no longer parks 10,000px off-screen                                     */
+
+.hero-art .ring{animation:none}
+
+body::before{display:none}
+
+body{
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(58% 44% at 82% -6%,rgba(47,214,165,.16),transparent 62%),
+    radial-gradient(52% 40% at 6% 2%,rgba(90,169,255,.14),transparent 60%);
+  background-repeat:no-repeat;
+  background-size:100% 900px;
+  background-position:top center;
+}
+[data-theme="light"] body{
+  background-image:
+    radial-gradient(58% 44% at 82% -6%,rgba(47,214,165,.10),transparent 62%),
+    radial-gradient(52% 40% at 6% 2%,rgba(90,169,255,.10),transparent 60%);
+}
+
+.skip{position:absolute;top:0;inset-inline-start:0;transform:translateY(-160%);transition:none}
+.skip:focus{transform:none;background:var(--surface);padding:10px 16px;border-radius:10px;z-index:99}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{transition:none}
+}
