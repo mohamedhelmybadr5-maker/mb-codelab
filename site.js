@@ -150,7 +150,6 @@
     var links = document.querySelectorAll('[data-dev-link]');
     for (var j = 0; j < links.length; j++) {
       var kind = links[j].getAttribute('data-dev-link');
-      if (kind === 'github') { continue; }
       var val = typeof dev[kind] === 'string' ? dev[kind].trim() : '';
       if (!val) { links[j].setAttribute('hidden', ''); continue; }
       var href = '';
