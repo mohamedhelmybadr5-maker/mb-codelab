@@ -483,7 +483,11 @@
           ]
         }
       ],
-      "screenshots": [],
+      "screenshots": [
+        "shot-albader-1.png",
+        "shot-albader-2.png",
+        "shot-albader-3.png"
+      ],
       "versions": [
         {
           "version": "1.2.0",
