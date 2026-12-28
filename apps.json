@@ -416,6 +416,87 @@
           "minAndroid": "7.0"
         }
       ]
+    },
+    {
+      "id": "albader",
+      "name": "البدر",
+      "tagline": "تطبيق أمان عربي",
+      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
+      "category": "security",
+      "icon": "icon-albader.png",
+      "package": "com.mohamedbadr.albader",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 7,
+      "sizeLabel": "26.8 ميجابايت",
+      "sizeBytes": 28095470,
+      "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+      "updated": "2026-12-28",
+      "order": 6,
+      "featured": false,
+      "features": [
+        "بيشتغل أونلاين",
+        "شغل في الخلفية"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.INTERNET",
+          "label": "الإنترنت",
+          "why": "عشان يجيب البيانات اللي محتاجها من النت."
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION",
+          "label": "الموقع التقريبي",
+          "why": "عشان يعرف منطقتك التقريبية."
+        },
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-28",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "albader-v1.2.0",
+          "sizeBytes": 28095470,
+          "sizeLabel": "26.8 ميجابايت",
+          "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/albader-v1.2.0\/upload-1798489852035-base.apk",
+          "fileName": "upload-1798489852035-base.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/albader-v1.2.0\/upload-1798489852035-base.apk",
+        "fileName": "upload-1798489852035-base.apk"
+      }
     }
   ],
   "hidden": []
