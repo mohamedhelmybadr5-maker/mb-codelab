@@ -437,7 +437,7 @@
       "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
       "updated": "2026-12-28",
       "order": 6,
-      "featured": false,
+      "featured": true,
       "features": [
         "بيشتغل أونلاين",
         "شغل في الخلفية"
