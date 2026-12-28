@@ -29,8 +29,8 @@
   ],
   "apps": [
     {
-      "id": "dirbadr",
-      "name": "درع البدر",
+      "id": "perf00",
+      "name": "درع البدر 1",
       "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
       "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
       "category": "security",
@@ -139,7 +139,7 @@
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/dirbadr-v1.0.0\/dirbadr-1.0.0.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
         "fileName": "dirbadr-1.0.0.apk"
       },
       "screenshots": [],
@@ -152,7 +152,7 @@
           "sizeBytes": 13702622,
           "sizeLabel": "13.1 ميجابايت",
           "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/dirbadr-v1.0.0\/dirbadr-1.0.0.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
           "fileName": "dirbadr-1.0.0.apk",
           "date": "2026-12-28",
           "minAndroid": "8.0"
@@ -160,8 +160,8 @@
       ]
     },
     {
-      "id": "badoura",
-      "name": "بدورة",
+      "id": "perf01",
+      "name": "بدورة 2",
       "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
       "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
       "category": "games",
@@ -203,7 +203,7 @@
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/badoura-v1.0\/badoura-1.0.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
         "fileName": "badoura-1.0.apk"
       },
       "screenshots": [],
@@ -216,7 +216,7 @@
           "sizeBytes": 3558047,
           "sizeLabel": "3.4 ميجابايت",
           "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/badoura-v1.0\/badoura-1.0.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
           "fileName": "badoura-1.0.apk",
           "date": "2026-12-27",
           "minAndroid": "5.0"
@@ -224,8 +224,8 @@
       ]
     },
     {
-      "id": "trillion",
-      "name": "من سيربح الترليون",
+      "id": "perf02",
+      "name": "من سيربح الترليون 3",
       "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
       "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
       "category": "quiz",
@@ -258,7 +258,7 @@
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/trillion-v1.0\/trillion-1.0.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
         "fileName": "trillion-1.0.apk"
       },
       "screenshots": [],
@@ -271,7 +271,7 @@
           "sizeBytes": 119672,
           "sizeLabel": "117 كيلوبايت",
           "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/trillion-v1.0\/trillion-1.0.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
           "fileName": "trillion-1.0.apk",
           "date": "2026-12-26",
           "minAndroid": "5.0"
@@ -279,8 +279,8 @@
       ]
     },
     {
-      "id": "rahatbal",
-      "name": "راحة بال",
+      "id": "perf03",
+      "name": "راحة بال 4",
       "tagline": "ألغاز من غير وقت ولا خسارة",
       "description": "٨ مراحل و٨٠ مستوى وخمسة أنواع ألغاز، من غير مؤقت ومن غير خسارة، وتقدمك محفوظ على جهازك.",
       "category": "puzzles",
@@ -309,7 +309,7 @@
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/rahatbal-v1.1\/rahatbal-1.1.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
         "fileName": "rahatbal-1.1.apk"
       },
       "screenshots": [],
@@ -322,7 +322,7 @@
           "sizeBytes": 185510,
           "sizeLabel": "181 كيلوبايت",
           "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/rahatbal-v1.1\/rahatbal-1.1.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
           "fileName": "rahatbal-1.1.apk",
           "date": "null",
           "minAndroid": "5.0"
@@ -330,8 +330,8 @@
       ]
     },
     {
-      "id": "daftar",
-      "name": "دفتر المحل",
+      "id": "perf04",
+      "name": "دفتر المحل 5",
       "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
       "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
       "category": "tools",
@@ -397,7 +397,7 @@
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/daftar-v1.0.0\/dafr-el-mahall-1.0.0.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
         "fileName": "dafr-el-mahall-1.0.0.apk"
       },
       "screenshots": [],
@@ -410,7 +410,7 @@
           "sizeBytes": 36203539,
           "sizeLabel": "34.5 ميجابايت",
           "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/daftar-v1.0.0\/dafr-el-mahall-1.0.0.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
           "fileName": "dafr-el-mahall-1.0.0.apk",
           "date": "2026-12-28",
           "minAndroid": "7.0"
@@ -418,8 +418,8 @@
       ]
     },
     {
-      "id": "albader",
-      "name": "البدر",
+      "id": "perf05",
+      "name": "البدر 6",
       "tagline": "تطبيق أمان عربي",
       "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
       "category": "security",
@@ -487,14 +487,4244 @@
           "sizeBytes": 28095470,
           "sizeLabel": "26.8 ميجابايت",
           "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/albader-v1.2.0\/upload-1798489852035-base.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
           "fileName": "upload-1798489852035-base.apk",
           "date": "2026-12-28",
           "minAndroid": "8.0"
         }
       ],
       "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/albader-v1.2.0\/upload-1798489852035-base.apk",
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+        "fileName": "upload-1798489852035-base.apk"
+      }
+    },
+    {
+      "id": "perf06",
+      "name": "درع البدر 7",
+      "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
+      "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
+      "category": "security",
+      "icon": "icon-dirbadr.png",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "sizeLabel": "13.1 ميجابايت",
+      "sizeBytes": 13702622,
+      "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+      "updated": "2026-12-28",
+      "minAndroid": "8.0",
+      "package": "com.mohamedbadr.dirbadr",
+      "features": [
+        "فحص سريع للتطبيقات، وفحص كامل للملفات وملفات APK، وفحص ملف واحد تختاره.",
+        "قاعدة توقيعات محلية فيها ٥٧٢٥ بصمة SHA-256، وتقدر تحدّثها باستيراد ملف توقيعات.",
+        "تحليل ٣٧ إذن خطر، ودرجة خطورة من ١٠٠ لكل تطبيق مع سبب مكتوب.",
+        "عزل الملفات المشبوهة، واسترجاعها أو حذفها، وقائمة استثناءات.",
+        "حماية ٢٤ ساعة بخدمة دائمة ترجع بعد إعادة التشغيل، تراقب التطبيقات الجديدة والتنزيلات، وفحص يومي.",
+        "مانع إعلانات محلي يحجب ٢٢٧ نطاق إعلانات وتتبع، مع قائمة سماح وحظر واستثناء تطبيقات وعداد.",
+        "أدوات جهاز: التطبيقات والأذونات، الملفات الكبيرة والمكررة، البطارية والحرارة، التخزين والرام، فحص إعدادات الأمان، مولد كلمات مرور، وخزنة ملفات مشفرة AES-256."
+      ],
+      "permissions": [
+        {
+          "name": "QUERY_ALL_PACKAGES",
+          "label": "رؤية التطبيقات المثبتة",
+          "why": "عشان يقدر يفحص التطبيقات ويعرض أذوناتها ودرجة خطورتها."
+        },
+        {
+          "name": "MANAGE_EXTERNAL_STORAGE",
+          "label": "الوصول للملفات",
+          "why": "فحص الملفات وملفات APK، وعزل المشبوه منها لما تطلب."
+        },
+        {
+          "name": "READ_EXTERNAL_STORAGE",
+          "label": "قراءة الملفات",
+          "why": "قراءة الملفات اللي بتفحصها (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "WRITE_EXTERNAL_STORAGE",
+          "label": "كتابة الملفات",
+          "why": "نقل الملف المشبوه لمجلد العزل (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "POST_NOTIFICATIONS",
+          "label": "الإشعارات",
+          "why": "إشعار الحماية الدائم وتنبيهات نتيجة الفحص."
+        },
+        {
+          "name": "FOREGROUND_SERVICE",
+          "label": "خدمة دائمة",
+          "why": "تشغيل الحماية ٢٤ ساعة من غير ما النظام يوقفها."
+        },
+        {
+          "name": "FOREGROUND_SERVICE_SPECIAL_USE",
+          "label": "نوع الخدمة الدائمة",
+          "why": "تصريح نوع الخدمة المطلوب من أندرويد ١٤ وما بعده."
+        },
+        {
+          "name": "RECEIVE_BOOT_COMPLETED",
+          "label": "العمل بعد إعادة التشغيل",
+          "why": "ترجع الحماية تلقائيًا بعد ما تشغّل الجهاز."
+        },
+        {
+          "name": "PACKAGE_USAGE_STATS",
+          "label": "إحصاءات الاستخدام",
+          "why": "معرفة التطبيقات المستخدمة حديثًا لترتيب الفحص (بتفعّله من إعدادات النظام)."
+        },
+        {
+          "name": "REQUEST_DELETE_PACKAGES",
+          "label": "طلب حذف تطبيق",
+          "why": "حذف ملف APK أو تطبيق بعد موافقتك."
+        },
+        {
+          "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+          "label": "استثناء البطارية",
+          "why": "منع النظام من إيقاف خدمة الحماية."
+        },
+        {
+          "name": "WAKE_LOCK",
+          "label": "منع السكون",
+          "why": "إكمال الفحص من غير ما يقطعه النظام."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق، لكن الفحص ومانع الإعلانات شغالين على الجهاز. التطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "تصريح VPN",
+          "label": "شبكة محلية (VPN)",
+          "why": "مانع الإعلانات بيعدّي DNS على الجهاز نفسه، وبيوافق عليه من شاشة النظام."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول: الفاحص، الحماية ٢٤ ساعة، مانع الإعلانات، وأدوات الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+        "fileName": "dirbadr-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 7,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "dirbadr-v1.0.0",
+          "sizeBytes": 13702622,
+          "sizeLabel": "13.1 ميجابايت",
+          "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+          "fileName": "dirbadr-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "perf07",
+      "name": "بدورة 8",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "category": "games",
+      "icon": "icon-badoura.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "3.4 ميجابايت",
+      "sizeBytes": 3558047,
+      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+      "updated": "2026-12-27",
+      "minAndroid": "5.0",
+      "package": "com.badr.badoura",
+      "features": [
+        "٤ عوالم و٦٠ مرحلة.",
+        "متجر وإعدادات جوه اللعبة.",
+        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
+        "٦٠ إطار في الثانية على المقاسات المختلفة.",
+        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
+        "قسم المطور باسم محمد بدر.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
+          ]
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "notes": [
+            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
+            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
+            "٦٠ إطار على كل المقاسات."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 8,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "badoura-v1.0",
+          "sizeBytes": 3558047,
+          "sizeLabel": "3.4 ميجابايت",
+          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+          "fileName": "badoura-1.0.apk",
+          "date": "2026-12-27",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf08",
+      "name": "من سيربح الترليون 9",
+      "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
+      "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
+      "category": "quiz",
+      "icon": "icon-trillion.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "117 كيلوبايت",
+      "sizeBytes": 119672,
+      "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+      "updated": "2026-12-26",
+      "minAndroid": "5.0",
+      "package": "com.badr.trillion",
+      "features": [
+        "٢٦٦ سؤال في الدين والتاريخ والجغرافيا والعلوم والرياضة والتكنولوجيا، بتُختار عشوائيًا من غير تكرار.",
+        "١٥ سؤال في الجولة، بصعوبة متدرجة.",
+        "سلّم جوائز من ١٠٠٠ لحد ترليون، ونقطتا أمان عند السؤال ٥ و١٠.",
+        "الوسائل الأربعة: حذف إجابتين، رأي الجمهور، الاتصال بصديق، تغيير السؤال.",
+        "مؤقت ٣٠ ثانية لأول ٥ أسئلة، ٤٥ للخمسة اللي بعدهم، وبدون وقت في آخر ٥.",
+        "زر كتم للصوت، و«إجابة نهائية؟» قبل الحسم.",
+        "بدون إنترنت وبدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٢٦٦ سؤال والوسائل الأربعة شغالة، أوفلاين بالكامل."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+        "fileName": "trillion-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 9,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "trillion-v1.0",
+          "sizeBytes": 119672,
+          "sizeLabel": "117 كيلوبايت",
+          "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+          "fileName": "trillion-1.0.apk",
+          "date": "2026-12-26",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf09",
+      "name": "راحة بال 10",
+      "tagline": "ألغاز من غير وقت ولا خسارة",
+      "description": "٨ مراحل و٨٠ مستوى وخمسة أنواع ألغاز، من غير مؤقت ومن غير خسارة، وتقدمك محفوظ على جهازك.",
+      "category": "puzzles",
+      "icon": "icon-rahatbal.png",
+      "version": "1.1",
+      "versionCode": 2,
+      "sizeLabel": "181 كيلوبايت",
+      "sizeBytes": 185510,
+      "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+      "updated": "null",
+      "minAndroid": "5.0",
+      "package": "com.badr.rahatbal",
+      "features": [
+        "٨ مراحل و٨٠ مستوى.",
+        "٥ أنواع ألغاز.",
+        "بدون مؤقت وبدون خسارة.",
+        "تقدمك محفوظ على الجهاز.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.1",
+          "date": "null",
+          "notes": []
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+        "fileName": "rahatbal-1.1.apk"
+      },
+      "screenshots": [],
+      "order": 10,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.1",
+          "tag": "rahatbal-v1.1",
+          "sizeBytes": 185510,
+          "sizeLabel": "181 كيلوبايت",
+          "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+          "fileName": "rahatbal-1.1.apk",
+          "date": "null",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf10",
+      "name": "دفتر المحل 11",
+      "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
+      "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
+      "category": "tools",
+      "icon": "icon-daftar.png",
+      "version": "1.0.0",
+      "versionCode": 2003,
+      "sizeLabel": "34.5 ميجابايت",
+      "sizeBytes": 36203539,
+      "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+      "updated": "2026-12-28",
+      "minAndroid": "7.0",
+      "package": "com.mohamedbadr.dafr_el_mahall",
+      "features": [
+        "بيع وشراء ومخزون وتقارير.",
+        "بيانات مشفرة محفوظة على الجهاز، بدون سيرفر.",
+        "واجهة فاتحة وداكنة.",
+        "تفعيل لكل جهاز بمفتاح خاص."
+      ],
+      "permissions": [
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "قراءة باركود المنتجات بالكاميرا."
+        },
+        {
+          "name": "BLUETOOTH",
+          "label": "بلوتوث",
+          "why": "طباعة الفواتير على طابعة بلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_ADMIN",
+          "label": "إدارة البلوتوث",
+          "why": "الاتصال بطابعة البلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_CONNECT",
+          "label": "الاتصال بأجهزة بلوتوث",
+          "why": "إرسال الفاتورة للطابعة."
+        },
+        {
+          "name": "BLUETOOTH_SCAN",
+          "label": "البحث عن أجهزة بلوتوث",
+          "why": "اختيار الطابعة من قائمة الأجهزة القريبة."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق؛ الحسابات والبيانات كلها على الجهاز، والتطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول على الموقع: بيع وشراء ومخزون وتقارير، وبيانات مشفرة على الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+        "fileName": "dafr-el-mahall-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 11,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "daftar-v1.0.0",
+          "sizeBytes": 36203539,
+          "sizeLabel": "34.5 ميجابايت",
+          "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+          "fileName": "dafr-el-mahall-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "perf11",
+      "name": "البدر 12",
+      "tagline": "تطبيق أمان عربي",
+      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
+      "category": "security",
+      "icon": "icon-albader.png",
+      "package": "com.mohamedbadr.albader",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 7,
+      "sizeLabel": "26.8 ميجابايت",
+      "sizeBytes": 28095470,
+      "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+      "updated": "2026-12-28",
+      "order": 12,
+      "featured": false,
+      "features": [
+        "بيشتغل أونلاين",
+        "شغل في الخلفية"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.INTERNET",
+          "label": "الإنترنت",
+          "why": "عشان يجيب البيانات اللي محتاجها من النت."
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION",
+          "label": "الموقع التقريبي",
+          "why": "عشان يعرف منطقتك التقريبية."
+        },
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-28",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "albader-v1.2.0",
+          "sizeBytes": 28095470,
+          "sizeLabel": "26.8 ميجابايت",
+          "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+          "fileName": "upload-1798489852035-base.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+        "fileName": "upload-1798489852035-base.apk"
+      }
+    },
+    {
+      "id": "perf12",
+      "name": "درع البدر 13",
+      "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
+      "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
+      "category": "security",
+      "icon": "icon-dirbadr.png",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "sizeLabel": "13.1 ميجابايت",
+      "sizeBytes": 13702622,
+      "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+      "updated": "2026-12-28",
+      "minAndroid": "8.0",
+      "package": "com.mohamedbadr.dirbadr",
+      "features": [
+        "فحص سريع للتطبيقات، وفحص كامل للملفات وملفات APK، وفحص ملف واحد تختاره.",
+        "قاعدة توقيعات محلية فيها ٥٧٢٥ بصمة SHA-256، وتقدر تحدّثها باستيراد ملف توقيعات.",
+        "تحليل ٣٧ إذن خطر، ودرجة خطورة من ١٠٠ لكل تطبيق مع سبب مكتوب.",
+        "عزل الملفات المشبوهة، واسترجاعها أو حذفها، وقائمة استثناءات.",
+        "حماية ٢٤ ساعة بخدمة دائمة ترجع بعد إعادة التشغيل، تراقب التطبيقات الجديدة والتنزيلات، وفحص يومي.",
+        "مانع إعلانات محلي يحجب ٢٢٧ نطاق إعلانات وتتبع، مع قائمة سماح وحظر واستثناء تطبيقات وعداد.",
+        "أدوات جهاز: التطبيقات والأذونات، الملفات الكبيرة والمكررة، البطارية والحرارة، التخزين والرام، فحص إعدادات الأمان، مولد كلمات مرور، وخزنة ملفات مشفرة AES-256."
+      ],
+      "permissions": [
+        {
+          "name": "QUERY_ALL_PACKAGES",
+          "label": "رؤية التطبيقات المثبتة",
+          "why": "عشان يقدر يفحص التطبيقات ويعرض أذوناتها ودرجة خطورتها."
+        },
+        {
+          "name": "MANAGE_EXTERNAL_STORAGE",
+          "label": "الوصول للملفات",
+          "why": "فحص الملفات وملفات APK، وعزل المشبوه منها لما تطلب."
+        },
+        {
+          "name": "READ_EXTERNAL_STORAGE",
+          "label": "قراءة الملفات",
+          "why": "قراءة الملفات اللي بتفحصها (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "WRITE_EXTERNAL_STORAGE",
+          "label": "كتابة الملفات",
+          "why": "نقل الملف المشبوه لمجلد العزل (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "POST_NOTIFICATIONS",
+          "label": "الإشعارات",
+          "why": "إشعار الحماية الدائم وتنبيهات نتيجة الفحص."
+        },
+        {
+          "name": "FOREGROUND_SERVICE",
+          "label": "خدمة دائمة",
+          "why": "تشغيل الحماية ٢٤ ساعة من غير ما النظام يوقفها."
+        },
+        {
+          "name": "FOREGROUND_SERVICE_SPECIAL_USE",
+          "label": "نوع الخدمة الدائمة",
+          "why": "تصريح نوع الخدمة المطلوب من أندرويد ١٤ وما بعده."
+        },
+        {
+          "name": "RECEIVE_BOOT_COMPLETED",
+          "label": "العمل بعد إعادة التشغيل",
+          "why": "ترجع الحماية تلقائيًا بعد ما تشغّل الجهاز."
+        },
+        {
+          "name": "PACKAGE_USAGE_STATS",
+          "label": "إحصاءات الاستخدام",
+          "why": "معرفة التطبيقات المستخدمة حديثًا لترتيب الفحص (بتفعّله من إعدادات النظام)."
+        },
+        {
+          "name": "REQUEST_DELETE_PACKAGES",
+          "label": "طلب حذف تطبيق",
+          "why": "حذف ملف APK أو تطبيق بعد موافقتك."
+        },
+        {
+          "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+          "label": "استثناء البطارية",
+          "why": "منع النظام من إيقاف خدمة الحماية."
+        },
+        {
+          "name": "WAKE_LOCK",
+          "label": "منع السكون",
+          "why": "إكمال الفحص من غير ما يقطعه النظام."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق، لكن الفحص ومانع الإعلانات شغالين على الجهاز. التطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "تصريح VPN",
+          "label": "شبكة محلية (VPN)",
+          "why": "مانع الإعلانات بيعدّي DNS على الجهاز نفسه، وبيوافق عليه من شاشة النظام."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول: الفاحص، الحماية ٢٤ ساعة، مانع الإعلانات، وأدوات الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+        "fileName": "dirbadr-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 13,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "dirbadr-v1.0.0",
+          "sizeBytes": 13702622,
+          "sizeLabel": "13.1 ميجابايت",
+          "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+          "fileName": "dirbadr-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "perf13",
+      "name": "بدورة 14",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "category": "games",
+      "icon": "icon-badoura.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "3.4 ميجابايت",
+      "sizeBytes": 3558047,
+      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+      "updated": "2026-12-27",
+      "minAndroid": "5.0",
+      "package": "com.badr.badoura",
+      "features": [
+        "٤ عوالم و٦٠ مرحلة.",
+        "متجر وإعدادات جوه اللعبة.",
+        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
+        "٦٠ إطار في الثانية على المقاسات المختلفة.",
+        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
+        "قسم المطور باسم محمد بدر.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
+          ]
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "notes": [
+            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
+            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
+            "٦٠ إطار على كل المقاسات."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 14,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "badoura-v1.0",
+          "sizeBytes": 3558047,
+          "sizeLabel": "3.4 ميجابايت",
+          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+          "fileName": "badoura-1.0.apk",
+          "date": "2026-12-27",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf14",
+      "name": "من سيربح الترليون 15",
+      "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
+      "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
+      "category": "quiz",
+      "icon": "icon-trillion.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "117 كيلوبايت",
+      "sizeBytes": 119672,
+      "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+      "updated": "2026-12-26",
+      "minAndroid": "5.0",
+      "package": "com.badr.trillion",
+      "features": [
+        "٢٦٦ سؤال في الدين والتاريخ والجغرافيا والعلوم والرياضة والتكنولوجيا، بتُختار عشوائيًا من غير تكرار.",
+        "١٥ سؤال في الجولة، بصعوبة متدرجة.",
+        "سلّم جوائز من ١٠٠٠ لحد ترليون، ونقطتا أمان عند السؤال ٥ و١٠.",
+        "الوسائل الأربعة: حذف إجابتين، رأي الجمهور، الاتصال بصديق، تغيير السؤال.",
+        "مؤقت ٣٠ ثانية لأول ٥ أسئلة، ٤٥ للخمسة اللي بعدهم، وبدون وقت في آخر ٥.",
+        "زر كتم للصوت، و«إجابة نهائية؟» قبل الحسم.",
+        "بدون إنترنت وبدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٢٦٦ سؤال والوسائل الأربعة شغالة، أوفلاين بالكامل."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+        "fileName": "trillion-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 15,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "trillion-v1.0",
+          "sizeBytes": 119672,
+          "sizeLabel": "117 كيلوبايت",
+          "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+          "fileName": "trillion-1.0.apk",
+          "date": "2026-12-26",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf15",
+      "name": "راحة بال 16",
+      "tagline": "ألغاز من غير وقت ولا خسارة",
+      "description": "٨ مراحل و٨٠ مستوى وخمسة أنواع ألغاز، من غير مؤقت ومن غير خسارة، وتقدمك محفوظ على جهازك.",
+      "category": "puzzles",
+      "icon": "icon-rahatbal.png",
+      "version": "1.1",
+      "versionCode": 2,
+      "sizeLabel": "181 كيلوبايت",
+      "sizeBytes": 185510,
+      "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+      "updated": "null",
+      "minAndroid": "5.0",
+      "package": "com.badr.rahatbal",
+      "features": [
+        "٨ مراحل و٨٠ مستوى.",
+        "٥ أنواع ألغاز.",
+        "بدون مؤقت وبدون خسارة.",
+        "تقدمك محفوظ على الجهاز.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.1",
+          "date": "null",
+          "notes": []
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+        "fileName": "rahatbal-1.1.apk"
+      },
+      "screenshots": [],
+      "order": 16,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.1",
+          "tag": "rahatbal-v1.1",
+          "sizeBytes": 185510,
+          "sizeLabel": "181 كيلوبايت",
+          "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+          "fileName": "rahatbal-1.1.apk",
+          "date": "null",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf16",
+      "name": "دفتر المحل 17",
+      "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
+      "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
+      "category": "tools",
+      "icon": "icon-daftar.png",
+      "version": "1.0.0",
+      "versionCode": 2003,
+      "sizeLabel": "34.5 ميجابايت",
+      "sizeBytes": 36203539,
+      "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+      "updated": "2026-12-28",
+      "minAndroid": "7.0",
+      "package": "com.mohamedbadr.dafr_el_mahall",
+      "features": [
+        "بيع وشراء ومخزون وتقارير.",
+        "بيانات مشفرة محفوظة على الجهاز، بدون سيرفر.",
+        "واجهة فاتحة وداكنة.",
+        "تفعيل لكل جهاز بمفتاح خاص."
+      ],
+      "permissions": [
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "قراءة باركود المنتجات بالكاميرا."
+        },
+        {
+          "name": "BLUETOOTH",
+          "label": "بلوتوث",
+          "why": "طباعة الفواتير على طابعة بلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_ADMIN",
+          "label": "إدارة البلوتوث",
+          "why": "الاتصال بطابعة البلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_CONNECT",
+          "label": "الاتصال بأجهزة بلوتوث",
+          "why": "إرسال الفاتورة للطابعة."
+        },
+        {
+          "name": "BLUETOOTH_SCAN",
+          "label": "البحث عن أجهزة بلوتوث",
+          "why": "اختيار الطابعة من قائمة الأجهزة القريبة."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق؛ الحسابات والبيانات كلها على الجهاز، والتطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول على الموقع: بيع وشراء ومخزون وتقارير، وبيانات مشفرة على الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+        "fileName": "dafr-el-mahall-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 17,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "daftar-v1.0.0",
+          "sizeBytes": 36203539,
+          "sizeLabel": "34.5 ميجابايت",
+          "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+          "fileName": "dafr-el-mahall-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "perf17",
+      "name": "البدر 18",
+      "tagline": "تطبيق أمان عربي",
+      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
+      "category": "security",
+      "icon": "icon-albader.png",
+      "package": "com.mohamedbadr.albader",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 7,
+      "sizeLabel": "26.8 ميجابايت",
+      "sizeBytes": 28095470,
+      "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+      "updated": "2026-12-28",
+      "order": 18,
+      "featured": false,
+      "features": [
+        "بيشتغل أونلاين",
+        "شغل في الخلفية"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.INTERNET",
+          "label": "الإنترنت",
+          "why": "عشان يجيب البيانات اللي محتاجها من النت."
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION",
+          "label": "الموقع التقريبي",
+          "why": "عشان يعرف منطقتك التقريبية."
+        },
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-28",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "albader-v1.2.0",
+          "sizeBytes": 28095470,
+          "sizeLabel": "26.8 ميجابايت",
+          "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+          "fileName": "upload-1798489852035-base.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+        "fileName": "upload-1798489852035-base.apk"
+      }
+    },
+    {
+      "id": "perf18",
+      "name": "درع البدر 19",
+      "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
+      "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
+      "category": "security",
+      "icon": "icon-dirbadr.png",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "sizeLabel": "13.1 ميجابايت",
+      "sizeBytes": 13702622,
+      "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+      "updated": "2026-12-28",
+      "minAndroid": "8.0",
+      "package": "com.mohamedbadr.dirbadr",
+      "features": [
+        "فحص سريع للتطبيقات، وفحص كامل للملفات وملفات APK، وفحص ملف واحد تختاره.",
+        "قاعدة توقيعات محلية فيها ٥٧٢٥ بصمة SHA-256، وتقدر تحدّثها باستيراد ملف توقيعات.",
+        "تحليل ٣٧ إذن خطر، ودرجة خطورة من ١٠٠ لكل تطبيق مع سبب مكتوب.",
+        "عزل الملفات المشبوهة، واسترجاعها أو حذفها، وقائمة استثناءات.",
+        "حماية ٢٤ ساعة بخدمة دائمة ترجع بعد إعادة التشغيل، تراقب التطبيقات الجديدة والتنزيلات، وفحص يومي.",
+        "مانع إعلانات محلي يحجب ٢٢٧ نطاق إعلانات وتتبع، مع قائمة سماح وحظر واستثناء تطبيقات وعداد.",
+        "أدوات جهاز: التطبيقات والأذونات، الملفات الكبيرة والمكررة، البطارية والحرارة، التخزين والرام، فحص إعدادات الأمان، مولد كلمات مرور، وخزنة ملفات مشفرة AES-256."
+      ],
+      "permissions": [
+        {
+          "name": "QUERY_ALL_PACKAGES",
+          "label": "رؤية التطبيقات المثبتة",
+          "why": "عشان يقدر يفحص التطبيقات ويعرض أذوناتها ودرجة خطورتها."
+        },
+        {
+          "name": "MANAGE_EXTERNAL_STORAGE",
+          "label": "الوصول للملفات",
+          "why": "فحص الملفات وملفات APK، وعزل المشبوه منها لما تطلب."
+        },
+        {
+          "name": "READ_EXTERNAL_STORAGE",
+          "label": "قراءة الملفات",
+          "why": "قراءة الملفات اللي بتفحصها (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "WRITE_EXTERNAL_STORAGE",
+          "label": "كتابة الملفات",
+          "why": "نقل الملف المشبوه لمجلد العزل (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "POST_NOTIFICATIONS",
+          "label": "الإشعارات",
+          "why": "إشعار الحماية الدائم وتنبيهات نتيجة الفحص."
+        },
+        {
+          "name": "FOREGROUND_SERVICE",
+          "label": "خدمة دائمة",
+          "why": "تشغيل الحماية ٢٤ ساعة من غير ما النظام يوقفها."
+        },
+        {
+          "name": "FOREGROUND_SERVICE_SPECIAL_USE",
+          "label": "نوع الخدمة الدائمة",
+          "why": "تصريح نوع الخدمة المطلوب من أندرويد ١٤ وما بعده."
+        },
+        {
+          "name": "RECEIVE_BOOT_COMPLETED",
+          "label": "العمل بعد إعادة التشغيل",
+          "why": "ترجع الحماية تلقائيًا بعد ما تشغّل الجهاز."
+        },
+        {
+          "name": "PACKAGE_USAGE_STATS",
+          "label": "إحصاءات الاستخدام",
+          "why": "معرفة التطبيقات المستخدمة حديثًا لترتيب الفحص (بتفعّله من إعدادات النظام)."
+        },
+        {
+          "name": "REQUEST_DELETE_PACKAGES",
+          "label": "طلب حذف تطبيق",
+          "why": "حذف ملف APK أو تطبيق بعد موافقتك."
+        },
+        {
+          "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+          "label": "استثناء البطارية",
+          "why": "منع النظام من إيقاف خدمة الحماية."
+        },
+        {
+          "name": "WAKE_LOCK",
+          "label": "منع السكون",
+          "why": "إكمال الفحص من غير ما يقطعه النظام."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق، لكن الفحص ومانع الإعلانات شغالين على الجهاز. التطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "تصريح VPN",
+          "label": "شبكة محلية (VPN)",
+          "why": "مانع الإعلانات بيعدّي DNS على الجهاز نفسه، وبيوافق عليه من شاشة النظام."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول: الفاحص، الحماية ٢٤ ساعة، مانع الإعلانات، وأدوات الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+        "fileName": "dirbadr-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 19,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "dirbadr-v1.0.0",
+          "sizeBytes": 13702622,
+          "sizeLabel": "13.1 ميجابايت",
+          "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+          "fileName": "dirbadr-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "perf19",
+      "name": "بدورة 20",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "category": "games",
+      "icon": "icon-badoura.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "3.4 ميجابايت",
+      "sizeBytes": 3558047,
+      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+      "updated": "2026-12-27",
+      "minAndroid": "5.0",
+      "package": "com.badr.badoura",
+      "features": [
+        "٤ عوالم و٦٠ مرحلة.",
+        "متجر وإعدادات جوه اللعبة.",
+        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
+        "٦٠ إطار في الثانية على المقاسات المختلفة.",
+        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
+        "قسم المطور باسم محمد بدر.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
+          ]
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "notes": [
+            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
+            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
+            "٦٠ إطار على كل المقاسات."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 20,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "badoura-v1.0",
+          "sizeBytes": 3558047,
+          "sizeLabel": "3.4 ميجابايت",
+          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+          "fileName": "badoura-1.0.apk",
+          "date": "2026-12-27",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf20",
+      "name": "من سيربح الترليون 21",
+      "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
+      "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
+      "category": "quiz",
+      "icon": "icon-trillion.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "117 كيلوبايت",
+      "sizeBytes": 119672,
+      "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+      "updated": "2026-12-26",
+      "minAndroid": "5.0",
+      "package": "com.badr.trillion",
+      "features": [
+        "٢٦٦ سؤال في الدين والتاريخ والجغرافيا والعلوم والرياضة والتكنولوجيا، بتُختار عشوائيًا من غير تكرار.",
+        "١٥ سؤال في الجولة، بصعوبة متدرجة.",
+        "سلّم جوائز من ١٠٠٠ لحد ترليون، ونقطتا أمان عند السؤال ٥ و١٠.",
+        "الوسائل الأربعة: حذف إجابتين، رأي الجمهور، الاتصال بصديق، تغيير السؤال.",
+        "مؤقت ٣٠ ثانية لأول ٥ أسئلة، ٤٥ للخمسة اللي بعدهم، وبدون وقت في آخر ٥.",
+        "زر كتم للصوت، و«إجابة نهائية؟» قبل الحسم.",
+        "بدون إنترنت وبدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٢٦٦ سؤال والوسائل الأربعة شغالة، أوفلاين بالكامل."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+        "fileName": "trillion-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 21,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "trillion-v1.0",
+          "sizeBytes": 119672,
+          "sizeLabel": "117 كيلوبايت",
+          "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+          "fileName": "trillion-1.0.apk",
+          "date": "2026-12-26",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf21",
+      "name": "راحة بال 22",
+      "tagline": "ألغاز من غير وقت ولا خسارة",
+      "description": "٨ مراحل و٨٠ مستوى وخمسة أنواع ألغاز، من غير مؤقت ومن غير خسارة، وتقدمك محفوظ على جهازك.",
+      "category": "puzzles",
+      "icon": "icon-rahatbal.png",
+      "version": "1.1",
+      "versionCode": 2,
+      "sizeLabel": "181 كيلوبايت",
+      "sizeBytes": 185510,
+      "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+      "updated": "null",
+      "minAndroid": "5.0",
+      "package": "com.badr.rahatbal",
+      "features": [
+        "٨ مراحل و٨٠ مستوى.",
+        "٥ أنواع ألغاز.",
+        "بدون مؤقت وبدون خسارة.",
+        "تقدمك محفوظ على الجهاز.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.1",
+          "date": "null",
+          "notes": []
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+        "fileName": "rahatbal-1.1.apk"
+      },
+      "screenshots": [],
+      "order": 22,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.1",
+          "tag": "rahatbal-v1.1",
+          "sizeBytes": 185510,
+          "sizeLabel": "181 كيلوبايت",
+          "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+          "fileName": "rahatbal-1.1.apk",
+          "date": "null",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf22",
+      "name": "دفتر المحل 23",
+      "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
+      "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
+      "category": "tools",
+      "icon": "icon-daftar.png",
+      "version": "1.0.0",
+      "versionCode": 2003,
+      "sizeLabel": "34.5 ميجابايت",
+      "sizeBytes": 36203539,
+      "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+      "updated": "2026-12-28",
+      "minAndroid": "7.0",
+      "package": "com.mohamedbadr.dafr_el_mahall",
+      "features": [
+        "بيع وشراء ومخزون وتقارير.",
+        "بيانات مشفرة محفوظة على الجهاز، بدون سيرفر.",
+        "واجهة فاتحة وداكنة.",
+        "تفعيل لكل جهاز بمفتاح خاص."
+      ],
+      "permissions": [
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "قراءة باركود المنتجات بالكاميرا."
+        },
+        {
+          "name": "BLUETOOTH",
+          "label": "بلوتوث",
+          "why": "طباعة الفواتير على طابعة بلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_ADMIN",
+          "label": "إدارة البلوتوث",
+          "why": "الاتصال بطابعة البلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_CONNECT",
+          "label": "الاتصال بأجهزة بلوتوث",
+          "why": "إرسال الفاتورة للطابعة."
+        },
+        {
+          "name": "BLUETOOTH_SCAN",
+          "label": "البحث عن أجهزة بلوتوث",
+          "why": "اختيار الطابعة من قائمة الأجهزة القريبة."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق؛ الحسابات والبيانات كلها على الجهاز، والتطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول على الموقع: بيع وشراء ومخزون وتقارير، وبيانات مشفرة على الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+        "fileName": "dafr-el-mahall-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 23,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "daftar-v1.0.0",
+          "sizeBytes": 36203539,
+          "sizeLabel": "34.5 ميجابايت",
+          "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+          "fileName": "dafr-el-mahall-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "perf23",
+      "name": "البدر 24",
+      "tagline": "تطبيق أمان عربي",
+      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
+      "category": "security",
+      "icon": "icon-albader.png",
+      "package": "com.mohamedbadr.albader",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 7,
+      "sizeLabel": "26.8 ميجابايت",
+      "sizeBytes": 28095470,
+      "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+      "updated": "2026-12-28",
+      "order": 24,
+      "featured": false,
+      "features": [
+        "بيشتغل أونلاين",
+        "شغل في الخلفية"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.INTERNET",
+          "label": "الإنترنت",
+          "why": "عشان يجيب البيانات اللي محتاجها من النت."
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION",
+          "label": "الموقع التقريبي",
+          "why": "عشان يعرف منطقتك التقريبية."
+        },
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-28",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "albader-v1.2.0",
+          "sizeBytes": 28095470,
+          "sizeLabel": "26.8 ميجابايت",
+          "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+          "fileName": "upload-1798489852035-base.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+        "fileName": "upload-1798489852035-base.apk"
+      }
+    },
+    {
+      "id": "perf24",
+      "name": "درع البدر 25",
+      "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
+      "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
+      "category": "security",
+      "icon": "icon-dirbadr.png",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "sizeLabel": "13.1 ميجابايت",
+      "sizeBytes": 13702622,
+      "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+      "updated": "2026-12-28",
+      "minAndroid": "8.0",
+      "package": "com.mohamedbadr.dirbadr",
+      "features": [
+        "فحص سريع للتطبيقات، وفحص كامل للملفات وملفات APK، وفحص ملف واحد تختاره.",
+        "قاعدة توقيعات محلية فيها ٥٧٢٥ بصمة SHA-256، وتقدر تحدّثها باستيراد ملف توقيعات.",
+        "تحليل ٣٧ إذن خطر، ودرجة خطورة من ١٠٠ لكل تطبيق مع سبب مكتوب.",
+        "عزل الملفات المشبوهة، واسترجاعها أو حذفها، وقائمة استثناءات.",
+        "حماية ٢٤ ساعة بخدمة دائمة ترجع بعد إعادة التشغيل، تراقب التطبيقات الجديدة والتنزيلات، وفحص يومي.",
+        "مانع إعلانات محلي يحجب ٢٢٧ نطاق إعلانات وتتبع، مع قائمة سماح وحظر واستثناء تطبيقات وعداد.",
+        "أدوات جهاز: التطبيقات والأذونات، الملفات الكبيرة والمكررة، البطارية والحرارة، التخزين والرام، فحص إعدادات الأمان، مولد كلمات مرور، وخزنة ملفات مشفرة AES-256."
+      ],
+      "permissions": [
+        {
+          "name": "QUERY_ALL_PACKAGES",
+          "label": "رؤية التطبيقات المثبتة",
+          "why": "عشان يقدر يفحص التطبيقات ويعرض أذوناتها ودرجة خطورتها."
+        },
+        {
+          "name": "MANAGE_EXTERNAL_STORAGE",
+          "label": "الوصول للملفات",
+          "why": "فحص الملفات وملفات APK، وعزل المشبوه منها لما تطلب."
+        },
+        {
+          "name": "READ_EXTERNAL_STORAGE",
+          "label": "قراءة الملفات",
+          "why": "قراءة الملفات اللي بتفحصها (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "WRITE_EXTERNAL_STORAGE",
+          "label": "كتابة الملفات",
+          "why": "نقل الملف المشبوه لمجلد العزل (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "POST_NOTIFICATIONS",
+          "label": "الإشعارات",
+          "why": "إشعار الحماية الدائم وتنبيهات نتيجة الفحص."
+        },
+        {
+          "name": "FOREGROUND_SERVICE",
+          "label": "خدمة دائمة",
+          "why": "تشغيل الحماية ٢٤ ساعة من غير ما النظام يوقفها."
+        },
+        {
+          "name": "FOREGROUND_SERVICE_SPECIAL_USE",
+          "label": "نوع الخدمة الدائمة",
+          "why": "تصريح نوع الخدمة المطلوب من أندرويد ١٤ وما بعده."
+        },
+        {
+          "name": "RECEIVE_BOOT_COMPLETED",
+          "label": "العمل بعد إعادة التشغيل",
+          "why": "ترجع الحماية تلقائيًا بعد ما تشغّل الجهاز."
+        },
+        {
+          "name": "PACKAGE_USAGE_STATS",
+          "label": "إحصاءات الاستخدام",
+          "why": "معرفة التطبيقات المستخدمة حديثًا لترتيب الفحص (بتفعّله من إعدادات النظام)."
+        },
+        {
+          "name": "REQUEST_DELETE_PACKAGES",
+          "label": "طلب حذف تطبيق",
+          "why": "حذف ملف APK أو تطبيق بعد موافقتك."
+        },
+        {
+          "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+          "label": "استثناء البطارية",
+          "why": "منع النظام من إيقاف خدمة الحماية."
+        },
+        {
+          "name": "WAKE_LOCK",
+          "label": "منع السكون",
+          "why": "إكمال الفحص من غير ما يقطعه النظام."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق، لكن الفحص ومانع الإعلانات شغالين على الجهاز. التطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "تصريح VPN",
+          "label": "شبكة محلية (VPN)",
+          "why": "مانع الإعلانات بيعدّي DNS على الجهاز نفسه، وبيوافق عليه من شاشة النظام."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول: الفاحص، الحماية ٢٤ ساعة، مانع الإعلانات، وأدوات الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+        "fileName": "dirbadr-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 25,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "dirbadr-v1.0.0",
+          "sizeBytes": 13702622,
+          "sizeLabel": "13.1 ميجابايت",
+          "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+          "fileName": "dirbadr-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "perf25",
+      "name": "بدورة 26",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "category": "games",
+      "icon": "icon-badoura.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "3.4 ميجابايت",
+      "sizeBytes": 3558047,
+      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+      "updated": "2026-12-27",
+      "minAndroid": "5.0",
+      "package": "com.badr.badoura",
+      "features": [
+        "٤ عوالم و٦٠ مرحلة.",
+        "متجر وإعدادات جوه اللعبة.",
+        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
+        "٦٠ إطار في الثانية على المقاسات المختلفة.",
+        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
+        "قسم المطور باسم محمد بدر.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
+          ]
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "notes": [
+            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
+            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
+            "٦٠ إطار على كل المقاسات."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 26,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "badoura-v1.0",
+          "sizeBytes": 3558047,
+          "sizeLabel": "3.4 ميجابايت",
+          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+          "fileName": "badoura-1.0.apk",
+          "date": "2026-12-27",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf26",
+      "name": "من سيربح الترليون 27",
+      "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
+      "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
+      "category": "quiz",
+      "icon": "icon-trillion.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "117 كيلوبايت",
+      "sizeBytes": 119672,
+      "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+      "updated": "2026-12-26",
+      "minAndroid": "5.0",
+      "package": "com.badr.trillion",
+      "features": [
+        "٢٦٦ سؤال في الدين والتاريخ والجغرافيا والعلوم والرياضة والتكنولوجيا، بتُختار عشوائيًا من غير تكرار.",
+        "١٥ سؤال في الجولة، بصعوبة متدرجة.",
+        "سلّم جوائز من ١٠٠٠ لحد ترليون، ونقطتا أمان عند السؤال ٥ و١٠.",
+        "الوسائل الأربعة: حذف إجابتين، رأي الجمهور، الاتصال بصديق، تغيير السؤال.",
+        "مؤقت ٣٠ ثانية لأول ٥ أسئلة، ٤٥ للخمسة اللي بعدهم، وبدون وقت في آخر ٥.",
+        "زر كتم للصوت، و«إجابة نهائية؟» قبل الحسم.",
+        "بدون إنترنت وبدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٢٦٦ سؤال والوسائل الأربعة شغالة، أوفلاين بالكامل."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+        "fileName": "trillion-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 27,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "trillion-v1.0",
+          "sizeBytes": 119672,
+          "sizeLabel": "117 كيلوبايت",
+          "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+          "fileName": "trillion-1.0.apk",
+          "date": "2026-12-26",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf27",
+      "name": "راحة بال 28",
+      "tagline": "ألغاز من غير وقت ولا خسارة",
+      "description": "٨ مراحل و٨٠ مستوى وخمسة أنواع ألغاز، من غير مؤقت ومن غير خسارة، وتقدمك محفوظ على جهازك.",
+      "category": "puzzles",
+      "icon": "icon-rahatbal.png",
+      "version": "1.1",
+      "versionCode": 2,
+      "sizeLabel": "181 كيلوبايت",
+      "sizeBytes": 185510,
+      "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+      "updated": "null",
+      "minAndroid": "5.0",
+      "package": "com.badr.rahatbal",
+      "features": [
+        "٨ مراحل و٨٠ مستوى.",
+        "٥ أنواع ألغاز.",
+        "بدون مؤقت وبدون خسارة.",
+        "تقدمك محفوظ على الجهاز.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.1",
+          "date": "null",
+          "notes": []
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+        "fileName": "rahatbal-1.1.apk"
+      },
+      "screenshots": [],
+      "order": 28,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.1",
+          "tag": "rahatbal-v1.1",
+          "sizeBytes": 185510,
+          "sizeLabel": "181 كيلوبايت",
+          "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+          "fileName": "rahatbal-1.1.apk",
+          "date": "null",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf28",
+      "name": "دفتر المحل 29",
+      "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
+      "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
+      "category": "tools",
+      "icon": "icon-daftar.png",
+      "version": "1.0.0",
+      "versionCode": 2003,
+      "sizeLabel": "34.5 ميجابايت",
+      "sizeBytes": 36203539,
+      "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+      "updated": "2026-12-28",
+      "minAndroid": "7.0",
+      "package": "com.mohamedbadr.dafr_el_mahall",
+      "features": [
+        "بيع وشراء ومخزون وتقارير.",
+        "بيانات مشفرة محفوظة على الجهاز، بدون سيرفر.",
+        "واجهة فاتحة وداكنة.",
+        "تفعيل لكل جهاز بمفتاح خاص."
+      ],
+      "permissions": [
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "قراءة باركود المنتجات بالكاميرا."
+        },
+        {
+          "name": "BLUETOOTH",
+          "label": "بلوتوث",
+          "why": "طباعة الفواتير على طابعة بلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_ADMIN",
+          "label": "إدارة البلوتوث",
+          "why": "الاتصال بطابعة البلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_CONNECT",
+          "label": "الاتصال بأجهزة بلوتوث",
+          "why": "إرسال الفاتورة للطابعة."
+        },
+        {
+          "name": "BLUETOOTH_SCAN",
+          "label": "البحث عن أجهزة بلوتوث",
+          "why": "اختيار الطابعة من قائمة الأجهزة القريبة."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق؛ الحسابات والبيانات كلها على الجهاز، والتطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول على الموقع: بيع وشراء ومخزون وتقارير، وبيانات مشفرة على الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+        "fileName": "dafr-el-mahall-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 29,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "daftar-v1.0.0",
+          "sizeBytes": 36203539,
+          "sizeLabel": "34.5 ميجابايت",
+          "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+          "fileName": "dafr-el-mahall-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "perf29",
+      "name": "البدر 30",
+      "tagline": "تطبيق أمان عربي",
+      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
+      "category": "security",
+      "icon": "icon-albader.png",
+      "package": "com.mohamedbadr.albader",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 7,
+      "sizeLabel": "26.8 ميجابايت",
+      "sizeBytes": 28095470,
+      "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+      "updated": "2026-12-28",
+      "order": 30,
+      "featured": false,
+      "features": [
+        "بيشتغل أونلاين",
+        "شغل في الخلفية"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.INTERNET",
+          "label": "الإنترنت",
+          "why": "عشان يجيب البيانات اللي محتاجها من النت."
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION",
+          "label": "الموقع التقريبي",
+          "why": "عشان يعرف منطقتك التقريبية."
+        },
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-28",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "albader-v1.2.0",
+          "sizeBytes": 28095470,
+          "sizeLabel": "26.8 ميجابايت",
+          "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+          "fileName": "upload-1798489852035-base.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+        "fileName": "upload-1798489852035-base.apk"
+      }
+    },
+    {
+      "id": "perf30",
+      "name": "درع البدر 31",
+      "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
+      "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
+      "category": "security",
+      "icon": "icon-dirbadr.png",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "sizeLabel": "13.1 ميجابايت",
+      "sizeBytes": 13702622,
+      "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+      "updated": "2026-12-28",
+      "minAndroid": "8.0",
+      "package": "com.mohamedbadr.dirbadr",
+      "features": [
+        "فحص سريع للتطبيقات، وفحص كامل للملفات وملفات APK، وفحص ملف واحد تختاره.",
+        "قاعدة توقيعات محلية فيها ٥٧٢٥ بصمة SHA-256، وتقدر تحدّثها باستيراد ملف توقيعات.",
+        "تحليل ٣٧ إذن خطر، ودرجة خطورة من ١٠٠ لكل تطبيق مع سبب مكتوب.",
+        "عزل الملفات المشبوهة، واسترجاعها أو حذفها، وقائمة استثناءات.",
+        "حماية ٢٤ ساعة بخدمة دائمة ترجع بعد إعادة التشغيل، تراقب التطبيقات الجديدة والتنزيلات، وفحص يومي.",
+        "مانع إعلانات محلي يحجب ٢٢٧ نطاق إعلانات وتتبع، مع قائمة سماح وحظر واستثناء تطبيقات وعداد.",
+        "أدوات جهاز: التطبيقات والأذونات، الملفات الكبيرة والمكررة، البطارية والحرارة، التخزين والرام، فحص إعدادات الأمان، مولد كلمات مرور، وخزنة ملفات مشفرة AES-256."
+      ],
+      "permissions": [
+        {
+          "name": "QUERY_ALL_PACKAGES",
+          "label": "رؤية التطبيقات المثبتة",
+          "why": "عشان يقدر يفحص التطبيقات ويعرض أذوناتها ودرجة خطورتها."
+        },
+        {
+          "name": "MANAGE_EXTERNAL_STORAGE",
+          "label": "الوصول للملفات",
+          "why": "فحص الملفات وملفات APK، وعزل المشبوه منها لما تطلب."
+        },
+        {
+          "name": "READ_EXTERNAL_STORAGE",
+          "label": "قراءة الملفات",
+          "why": "قراءة الملفات اللي بتفحصها (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "WRITE_EXTERNAL_STORAGE",
+          "label": "كتابة الملفات",
+          "why": "نقل الملف المشبوه لمجلد العزل (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "POST_NOTIFICATIONS",
+          "label": "الإشعارات",
+          "why": "إشعار الحماية الدائم وتنبيهات نتيجة الفحص."
+        },
+        {
+          "name": "FOREGROUND_SERVICE",
+          "label": "خدمة دائمة",
+          "why": "تشغيل الحماية ٢٤ ساعة من غير ما النظام يوقفها."
+        },
+        {
+          "name": "FOREGROUND_SERVICE_SPECIAL_USE",
+          "label": "نوع الخدمة الدائمة",
+          "why": "تصريح نوع الخدمة المطلوب من أندرويد ١٤ وما بعده."
+        },
+        {
+          "name": "RECEIVE_BOOT_COMPLETED",
+          "label": "العمل بعد إعادة التشغيل",
+          "why": "ترجع الحماية تلقائيًا بعد ما تشغّل الجهاز."
+        },
+        {
+          "name": "PACKAGE_USAGE_STATS",
+          "label": "إحصاءات الاستخدام",
+          "why": "معرفة التطبيقات المستخدمة حديثًا لترتيب الفحص (بتفعّله من إعدادات النظام)."
+        },
+        {
+          "name": "REQUEST_DELETE_PACKAGES",
+          "label": "طلب حذف تطبيق",
+          "why": "حذف ملف APK أو تطبيق بعد موافقتك."
+        },
+        {
+          "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+          "label": "استثناء البطارية",
+          "why": "منع النظام من إيقاف خدمة الحماية."
+        },
+        {
+          "name": "WAKE_LOCK",
+          "label": "منع السكون",
+          "why": "إكمال الفحص من غير ما يقطعه النظام."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق، لكن الفحص ومانع الإعلانات شغالين على الجهاز. التطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "تصريح VPN",
+          "label": "شبكة محلية (VPN)",
+          "why": "مانع الإعلانات بيعدّي DNS على الجهاز نفسه، وبيوافق عليه من شاشة النظام."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول: الفاحص، الحماية ٢٤ ساعة، مانع الإعلانات، وأدوات الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+        "fileName": "dirbadr-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 31,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "dirbadr-v1.0.0",
+          "sizeBytes": 13702622,
+          "sizeLabel": "13.1 ميجابايت",
+          "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+          "fileName": "dirbadr-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "perf31",
+      "name": "بدورة 32",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "category": "games",
+      "icon": "icon-badoura.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "3.4 ميجابايت",
+      "sizeBytes": 3558047,
+      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+      "updated": "2026-12-27",
+      "minAndroid": "5.0",
+      "package": "com.badr.badoura",
+      "features": [
+        "٤ عوالم و٦٠ مرحلة.",
+        "متجر وإعدادات جوه اللعبة.",
+        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
+        "٦٠ إطار في الثانية على المقاسات المختلفة.",
+        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
+        "قسم المطور باسم محمد بدر.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
+          ]
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "notes": [
+            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
+            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
+            "٦٠ إطار على كل المقاسات."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 32,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "badoura-v1.0",
+          "sizeBytes": 3558047,
+          "sizeLabel": "3.4 ميجابايت",
+          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+          "fileName": "badoura-1.0.apk",
+          "date": "2026-12-27",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf32",
+      "name": "من سيربح الترليون 33",
+      "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
+      "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
+      "category": "quiz",
+      "icon": "icon-trillion.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "117 كيلوبايت",
+      "sizeBytes": 119672,
+      "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+      "updated": "2026-12-26",
+      "minAndroid": "5.0",
+      "package": "com.badr.trillion",
+      "features": [
+        "٢٦٦ سؤال في الدين والتاريخ والجغرافيا والعلوم والرياضة والتكنولوجيا، بتُختار عشوائيًا من غير تكرار.",
+        "١٥ سؤال في الجولة، بصعوبة متدرجة.",
+        "سلّم جوائز من ١٠٠٠ لحد ترليون، ونقطتا أمان عند السؤال ٥ و١٠.",
+        "الوسائل الأربعة: حذف إجابتين، رأي الجمهور، الاتصال بصديق، تغيير السؤال.",
+        "مؤقت ٣٠ ثانية لأول ٥ أسئلة، ٤٥ للخمسة اللي بعدهم، وبدون وقت في آخر ٥.",
+        "زر كتم للصوت، و«إجابة نهائية؟» قبل الحسم.",
+        "بدون إنترنت وبدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٢٦٦ سؤال والوسائل الأربعة شغالة، أوفلاين بالكامل."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+        "fileName": "trillion-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 33,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "trillion-v1.0",
+          "sizeBytes": 119672,
+          "sizeLabel": "117 كيلوبايت",
+          "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+          "fileName": "trillion-1.0.apk",
+          "date": "2026-12-26",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf33",
+      "name": "راحة بال 34",
+      "tagline": "ألغاز من غير وقت ولا خسارة",
+      "description": "٨ مراحل و٨٠ مستوى وخمسة أنواع ألغاز، من غير مؤقت ومن غير خسارة، وتقدمك محفوظ على جهازك.",
+      "category": "puzzles",
+      "icon": "icon-rahatbal.png",
+      "version": "1.1",
+      "versionCode": 2,
+      "sizeLabel": "181 كيلوبايت",
+      "sizeBytes": 185510,
+      "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+      "updated": "null",
+      "minAndroid": "5.0",
+      "package": "com.badr.rahatbal",
+      "features": [
+        "٨ مراحل و٨٠ مستوى.",
+        "٥ أنواع ألغاز.",
+        "بدون مؤقت وبدون خسارة.",
+        "تقدمك محفوظ على الجهاز.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.1",
+          "date": "null",
+          "notes": []
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+        "fileName": "rahatbal-1.1.apk"
+      },
+      "screenshots": [],
+      "order": 34,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.1",
+          "tag": "rahatbal-v1.1",
+          "sizeBytes": 185510,
+          "sizeLabel": "181 كيلوبايت",
+          "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+          "fileName": "rahatbal-1.1.apk",
+          "date": "null",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf34",
+      "name": "دفتر المحل 35",
+      "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
+      "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
+      "category": "tools",
+      "icon": "icon-daftar.png",
+      "version": "1.0.0",
+      "versionCode": 2003,
+      "sizeLabel": "34.5 ميجابايت",
+      "sizeBytes": 36203539,
+      "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+      "updated": "2026-12-28",
+      "minAndroid": "7.0",
+      "package": "com.mohamedbadr.dafr_el_mahall",
+      "features": [
+        "بيع وشراء ومخزون وتقارير.",
+        "بيانات مشفرة محفوظة على الجهاز، بدون سيرفر.",
+        "واجهة فاتحة وداكنة.",
+        "تفعيل لكل جهاز بمفتاح خاص."
+      ],
+      "permissions": [
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "قراءة باركود المنتجات بالكاميرا."
+        },
+        {
+          "name": "BLUETOOTH",
+          "label": "بلوتوث",
+          "why": "طباعة الفواتير على طابعة بلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_ADMIN",
+          "label": "إدارة البلوتوث",
+          "why": "الاتصال بطابعة البلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_CONNECT",
+          "label": "الاتصال بأجهزة بلوتوث",
+          "why": "إرسال الفاتورة للطابعة."
+        },
+        {
+          "name": "BLUETOOTH_SCAN",
+          "label": "البحث عن أجهزة بلوتوث",
+          "why": "اختيار الطابعة من قائمة الأجهزة القريبة."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق؛ الحسابات والبيانات كلها على الجهاز، والتطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول على الموقع: بيع وشراء ومخزون وتقارير، وبيانات مشفرة على الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+        "fileName": "dafr-el-mahall-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 35,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "daftar-v1.0.0",
+          "sizeBytes": 36203539,
+          "sizeLabel": "34.5 ميجابايت",
+          "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+          "fileName": "dafr-el-mahall-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "perf35",
+      "name": "البدر 36",
+      "tagline": "تطبيق أمان عربي",
+      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
+      "category": "security",
+      "icon": "icon-albader.png",
+      "package": "com.mohamedbadr.albader",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 7,
+      "sizeLabel": "26.8 ميجابايت",
+      "sizeBytes": 28095470,
+      "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+      "updated": "2026-12-28",
+      "order": 36,
+      "featured": false,
+      "features": [
+        "بيشتغل أونلاين",
+        "شغل في الخلفية"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.INTERNET",
+          "label": "الإنترنت",
+          "why": "عشان يجيب البيانات اللي محتاجها من النت."
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION",
+          "label": "الموقع التقريبي",
+          "why": "عشان يعرف منطقتك التقريبية."
+        },
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-28",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "albader-v1.2.0",
+          "sizeBytes": 28095470,
+          "sizeLabel": "26.8 ميجابايت",
+          "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+          "fileName": "upload-1798489852035-base.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+        "fileName": "upload-1798489852035-base.apk"
+      }
+    },
+    {
+      "id": "perf36",
+      "name": "درع البدر 37",
+      "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
+      "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
+      "category": "security",
+      "icon": "icon-dirbadr.png",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "sizeLabel": "13.1 ميجابايت",
+      "sizeBytes": 13702622,
+      "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+      "updated": "2026-12-28",
+      "minAndroid": "8.0",
+      "package": "com.mohamedbadr.dirbadr",
+      "features": [
+        "فحص سريع للتطبيقات، وفحص كامل للملفات وملفات APK، وفحص ملف واحد تختاره.",
+        "قاعدة توقيعات محلية فيها ٥٧٢٥ بصمة SHA-256، وتقدر تحدّثها باستيراد ملف توقيعات.",
+        "تحليل ٣٧ إذن خطر، ودرجة خطورة من ١٠٠ لكل تطبيق مع سبب مكتوب.",
+        "عزل الملفات المشبوهة، واسترجاعها أو حذفها، وقائمة استثناءات.",
+        "حماية ٢٤ ساعة بخدمة دائمة ترجع بعد إعادة التشغيل، تراقب التطبيقات الجديدة والتنزيلات، وفحص يومي.",
+        "مانع إعلانات محلي يحجب ٢٢٧ نطاق إعلانات وتتبع، مع قائمة سماح وحظر واستثناء تطبيقات وعداد.",
+        "أدوات جهاز: التطبيقات والأذونات، الملفات الكبيرة والمكررة، البطارية والحرارة، التخزين والرام، فحص إعدادات الأمان، مولد كلمات مرور، وخزنة ملفات مشفرة AES-256."
+      ],
+      "permissions": [
+        {
+          "name": "QUERY_ALL_PACKAGES",
+          "label": "رؤية التطبيقات المثبتة",
+          "why": "عشان يقدر يفحص التطبيقات ويعرض أذوناتها ودرجة خطورتها."
+        },
+        {
+          "name": "MANAGE_EXTERNAL_STORAGE",
+          "label": "الوصول للملفات",
+          "why": "فحص الملفات وملفات APK، وعزل المشبوه منها لما تطلب."
+        },
+        {
+          "name": "READ_EXTERNAL_STORAGE",
+          "label": "قراءة الملفات",
+          "why": "قراءة الملفات اللي بتفحصها (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "WRITE_EXTERNAL_STORAGE",
+          "label": "كتابة الملفات",
+          "why": "نقل الملف المشبوه لمجلد العزل (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "POST_NOTIFICATIONS",
+          "label": "الإشعارات",
+          "why": "إشعار الحماية الدائم وتنبيهات نتيجة الفحص."
+        },
+        {
+          "name": "FOREGROUND_SERVICE",
+          "label": "خدمة دائمة",
+          "why": "تشغيل الحماية ٢٤ ساعة من غير ما النظام يوقفها."
+        },
+        {
+          "name": "FOREGROUND_SERVICE_SPECIAL_USE",
+          "label": "نوع الخدمة الدائمة",
+          "why": "تصريح نوع الخدمة المطلوب من أندرويد ١٤ وما بعده."
+        },
+        {
+          "name": "RECEIVE_BOOT_COMPLETED",
+          "label": "العمل بعد إعادة التشغيل",
+          "why": "ترجع الحماية تلقائيًا بعد ما تشغّل الجهاز."
+        },
+        {
+          "name": "PACKAGE_USAGE_STATS",
+          "label": "إحصاءات الاستخدام",
+          "why": "معرفة التطبيقات المستخدمة حديثًا لترتيب الفحص (بتفعّله من إعدادات النظام)."
+        },
+        {
+          "name": "REQUEST_DELETE_PACKAGES",
+          "label": "طلب حذف تطبيق",
+          "why": "حذف ملف APK أو تطبيق بعد موافقتك."
+        },
+        {
+          "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+          "label": "استثناء البطارية",
+          "why": "منع النظام من إيقاف خدمة الحماية."
+        },
+        {
+          "name": "WAKE_LOCK",
+          "label": "منع السكون",
+          "why": "إكمال الفحص من غير ما يقطعه النظام."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق، لكن الفحص ومانع الإعلانات شغالين على الجهاز. التطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "تصريح VPN",
+          "label": "شبكة محلية (VPN)",
+          "why": "مانع الإعلانات بيعدّي DNS على الجهاز نفسه، وبيوافق عليه من شاشة النظام."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول: الفاحص، الحماية ٢٤ ساعة، مانع الإعلانات، وأدوات الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+        "fileName": "dirbadr-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 37,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "dirbadr-v1.0.0",
+          "sizeBytes": 13702622,
+          "sizeLabel": "13.1 ميجابايت",
+          "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+          "fileName": "dirbadr-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "perf37",
+      "name": "بدورة 38",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "category": "games",
+      "icon": "icon-badoura.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "3.4 ميجابايت",
+      "sizeBytes": 3558047,
+      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+      "updated": "2026-12-27",
+      "minAndroid": "5.0",
+      "package": "com.badr.badoura",
+      "features": [
+        "٤ عوالم و٦٠ مرحلة.",
+        "متجر وإعدادات جوه اللعبة.",
+        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
+        "٦٠ إطار في الثانية على المقاسات المختلفة.",
+        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
+        "قسم المطور باسم محمد بدر.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
+          ]
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "notes": [
+            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
+            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
+            "٦٠ إطار على كل المقاسات."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 38,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "badoura-v1.0",
+          "sizeBytes": 3558047,
+          "sizeLabel": "3.4 ميجابايت",
+          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+          "fileName": "badoura-1.0.apk",
+          "date": "2026-12-27",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf38",
+      "name": "من سيربح الترليون 39",
+      "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
+      "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
+      "category": "quiz",
+      "icon": "icon-trillion.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "117 كيلوبايت",
+      "sizeBytes": 119672,
+      "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+      "updated": "2026-12-26",
+      "minAndroid": "5.0",
+      "package": "com.badr.trillion",
+      "features": [
+        "٢٦٦ سؤال في الدين والتاريخ والجغرافيا والعلوم والرياضة والتكنولوجيا، بتُختار عشوائيًا من غير تكرار.",
+        "١٥ سؤال في الجولة، بصعوبة متدرجة.",
+        "سلّم جوائز من ١٠٠٠ لحد ترليون، ونقطتا أمان عند السؤال ٥ و١٠.",
+        "الوسائل الأربعة: حذف إجابتين، رأي الجمهور، الاتصال بصديق، تغيير السؤال.",
+        "مؤقت ٣٠ ثانية لأول ٥ أسئلة، ٤٥ للخمسة اللي بعدهم، وبدون وقت في آخر ٥.",
+        "زر كتم للصوت، و«إجابة نهائية؟» قبل الحسم.",
+        "بدون إنترنت وبدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٢٦٦ سؤال والوسائل الأربعة شغالة، أوفلاين بالكامل."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+        "fileName": "trillion-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 39,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "trillion-v1.0",
+          "sizeBytes": 119672,
+          "sizeLabel": "117 كيلوبايت",
+          "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+          "fileName": "trillion-1.0.apk",
+          "date": "2026-12-26",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf39",
+      "name": "راحة بال 40",
+      "tagline": "ألغاز من غير وقت ولا خسارة",
+      "description": "٨ مراحل و٨٠ مستوى وخمسة أنواع ألغاز، من غير مؤقت ومن غير خسارة، وتقدمك محفوظ على جهازك.",
+      "category": "puzzles",
+      "icon": "icon-rahatbal.png",
+      "version": "1.1",
+      "versionCode": 2,
+      "sizeLabel": "181 كيلوبايت",
+      "sizeBytes": 185510,
+      "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+      "updated": "null",
+      "minAndroid": "5.0",
+      "package": "com.badr.rahatbal",
+      "features": [
+        "٨ مراحل و٨٠ مستوى.",
+        "٥ أنواع ألغاز.",
+        "بدون مؤقت وبدون خسارة.",
+        "تقدمك محفوظ على الجهاز.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.1",
+          "date": "null",
+          "notes": []
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+        "fileName": "rahatbal-1.1.apk"
+      },
+      "screenshots": [],
+      "order": 40,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.1",
+          "tag": "rahatbal-v1.1",
+          "sizeBytes": 185510,
+          "sizeLabel": "181 كيلوبايت",
+          "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+          "fileName": "rahatbal-1.1.apk",
+          "date": "null",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf40",
+      "name": "دفتر المحل 41",
+      "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
+      "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
+      "category": "tools",
+      "icon": "icon-daftar.png",
+      "version": "1.0.0",
+      "versionCode": 2003,
+      "sizeLabel": "34.5 ميجابايت",
+      "sizeBytes": 36203539,
+      "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+      "updated": "2026-12-28",
+      "minAndroid": "7.0",
+      "package": "com.mohamedbadr.dafr_el_mahall",
+      "features": [
+        "بيع وشراء ومخزون وتقارير.",
+        "بيانات مشفرة محفوظة على الجهاز، بدون سيرفر.",
+        "واجهة فاتحة وداكنة.",
+        "تفعيل لكل جهاز بمفتاح خاص."
+      ],
+      "permissions": [
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "قراءة باركود المنتجات بالكاميرا."
+        },
+        {
+          "name": "BLUETOOTH",
+          "label": "بلوتوث",
+          "why": "طباعة الفواتير على طابعة بلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_ADMIN",
+          "label": "إدارة البلوتوث",
+          "why": "الاتصال بطابعة البلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_CONNECT",
+          "label": "الاتصال بأجهزة بلوتوث",
+          "why": "إرسال الفاتورة للطابعة."
+        },
+        {
+          "name": "BLUETOOTH_SCAN",
+          "label": "البحث عن أجهزة بلوتوث",
+          "why": "اختيار الطابعة من قائمة الأجهزة القريبة."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق؛ الحسابات والبيانات كلها على الجهاز، والتطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول على الموقع: بيع وشراء ومخزون وتقارير، وبيانات مشفرة على الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+        "fileName": "dafr-el-mahall-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 41,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "daftar-v1.0.0",
+          "sizeBytes": 36203539,
+          "sizeLabel": "34.5 ميجابايت",
+          "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+          "fileName": "dafr-el-mahall-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "perf41",
+      "name": "البدر 42",
+      "tagline": "تطبيق أمان عربي",
+      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
+      "category": "security",
+      "icon": "icon-albader.png",
+      "package": "com.mohamedbadr.albader",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 7,
+      "sizeLabel": "26.8 ميجابايت",
+      "sizeBytes": 28095470,
+      "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+      "updated": "2026-12-28",
+      "order": 42,
+      "featured": false,
+      "features": [
+        "بيشتغل أونلاين",
+        "شغل في الخلفية"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.INTERNET",
+          "label": "الإنترنت",
+          "why": "عشان يجيب البيانات اللي محتاجها من النت."
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION",
+          "label": "الموقع التقريبي",
+          "why": "عشان يعرف منطقتك التقريبية."
+        },
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-28",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "albader-v1.2.0",
+          "sizeBytes": 28095470,
+          "sizeLabel": "26.8 ميجابايت",
+          "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+          "fileName": "upload-1798489852035-base.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+        "fileName": "upload-1798489852035-base.apk"
+      }
+    },
+    {
+      "id": "perf42",
+      "name": "درع البدر 43",
+      "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
+      "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
+      "category": "security",
+      "icon": "icon-dirbadr.png",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "sizeLabel": "13.1 ميجابايت",
+      "sizeBytes": 13702622,
+      "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+      "updated": "2026-12-28",
+      "minAndroid": "8.0",
+      "package": "com.mohamedbadr.dirbadr",
+      "features": [
+        "فحص سريع للتطبيقات، وفحص كامل للملفات وملفات APK، وفحص ملف واحد تختاره.",
+        "قاعدة توقيعات محلية فيها ٥٧٢٥ بصمة SHA-256، وتقدر تحدّثها باستيراد ملف توقيعات.",
+        "تحليل ٣٧ إذن خطر، ودرجة خطورة من ١٠٠ لكل تطبيق مع سبب مكتوب.",
+        "عزل الملفات المشبوهة، واسترجاعها أو حذفها، وقائمة استثناءات.",
+        "حماية ٢٤ ساعة بخدمة دائمة ترجع بعد إعادة التشغيل، تراقب التطبيقات الجديدة والتنزيلات، وفحص يومي.",
+        "مانع إعلانات محلي يحجب ٢٢٧ نطاق إعلانات وتتبع، مع قائمة سماح وحظر واستثناء تطبيقات وعداد.",
+        "أدوات جهاز: التطبيقات والأذونات، الملفات الكبيرة والمكررة، البطارية والحرارة، التخزين والرام، فحص إعدادات الأمان، مولد كلمات مرور، وخزنة ملفات مشفرة AES-256."
+      ],
+      "permissions": [
+        {
+          "name": "QUERY_ALL_PACKAGES",
+          "label": "رؤية التطبيقات المثبتة",
+          "why": "عشان يقدر يفحص التطبيقات ويعرض أذوناتها ودرجة خطورتها."
+        },
+        {
+          "name": "MANAGE_EXTERNAL_STORAGE",
+          "label": "الوصول للملفات",
+          "why": "فحص الملفات وملفات APK، وعزل المشبوه منها لما تطلب."
+        },
+        {
+          "name": "READ_EXTERNAL_STORAGE",
+          "label": "قراءة الملفات",
+          "why": "قراءة الملفات اللي بتفحصها (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "WRITE_EXTERNAL_STORAGE",
+          "label": "كتابة الملفات",
+          "why": "نقل الملف المشبوه لمجلد العزل (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "POST_NOTIFICATIONS",
+          "label": "الإشعارات",
+          "why": "إشعار الحماية الدائم وتنبيهات نتيجة الفحص."
+        },
+        {
+          "name": "FOREGROUND_SERVICE",
+          "label": "خدمة دائمة",
+          "why": "تشغيل الحماية ٢٤ ساعة من غير ما النظام يوقفها."
+        },
+        {
+          "name": "FOREGROUND_SERVICE_SPECIAL_USE",
+          "label": "نوع الخدمة الدائمة",
+          "why": "تصريح نوع الخدمة المطلوب من أندرويد ١٤ وما بعده."
+        },
+        {
+          "name": "RECEIVE_BOOT_COMPLETED",
+          "label": "العمل بعد إعادة التشغيل",
+          "why": "ترجع الحماية تلقائيًا بعد ما تشغّل الجهاز."
+        },
+        {
+          "name": "PACKAGE_USAGE_STATS",
+          "label": "إحصاءات الاستخدام",
+          "why": "معرفة التطبيقات المستخدمة حديثًا لترتيب الفحص (بتفعّله من إعدادات النظام)."
+        },
+        {
+          "name": "REQUEST_DELETE_PACKAGES",
+          "label": "طلب حذف تطبيق",
+          "why": "حذف ملف APK أو تطبيق بعد موافقتك."
+        },
+        {
+          "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+          "label": "استثناء البطارية",
+          "why": "منع النظام من إيقاف خدمة الحماية."
+        },
+        {
+          "name": "WAKE_LOCK",
+          "label": "منع السكون",
+          "why": "إكمال الفحص من غير ما يقطعه النظام."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق، لكن الفحص ومانع الإعلانات شغالين على الجهاز. التطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "تصريح VPN",
+          "label": "شبكة محلية (VPN)",
+          "why": "مانع الإعلانات بيعدّي DNS على الجهاز نفسه، وبيوافق عليه من شاشة النظام."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول: الفاحص، الحماية ٢٤ ساعة، مانع الإعلانات، وأدوات الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+        "fileName": "dirbadr-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 43,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "dirbadr-v1.0.0",
+          "sizeBytes": 13702622,
+          "sizeLabel": "13.1 ميجابايت",
+          "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+          "fileName": "dirbadr-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "perf43",
+      "name": "بدورة 44",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "category": "games",
+      "icon": "icon-badoura.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "3.4 ميجابايت",
+      "sizeBytes": 3558047,
+      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+      "updated": "2026-12-27",
+      "minAndroid": "5.0",
+      "package": "com.badr.badoura",
+      "features": [
+        "٤ عوالم و٦٠ مرحلة.",
+        "متجر وإعدادات جوه اللعبة.",
+        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
+        "٦٠ إطار في الثانية على المقاسات المختلفة.",
+        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
+        "قسم المطور باسم محمد بدر.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
+          ]
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "notes": [
+            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
+            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
+            "٦٠ إطار على كل المقاسات."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 44,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "badoura-v1.0",
+          "sizeBytes": 3558047,
+          "sizeLabel": "3.4 ميجابايت",
+          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+          "fileName": "badoura-1.0.apk",
+          "date": "2026-12-27",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf44",
+      "name": "من سيربح الترليون 45",
+      "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
+      "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
+      "category": "quiz",
+      "icon": "icon-trillion.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "117 كيلوبايت",
+      "sizeBytes": 119672,
+      "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+      "updated": "2026-12-26",
+      "minAndroid": "5.0",
+      "package": "com.badr.trillion",
+      "features": [
+        "٢٦٦ سؤال في الدين والتاريخ والجغرافيا والعلوم والرياضة والتكنولوجيا، بتُختار عشوائيًا من غير تكرار.",
+        "١٥ سؤال في الجولة، بصعوبة متدرجة.",
+        "سلّم جوائز من ١٠٠٠ لحد ترليون، ونقطتا أمان عند السؤال ٥ و١٠.",
+        "الوسائل الأربعة: حذف إجابتين، رأي الجمهور، الاتصال بصديق، تغيير السؤال.",
+        "مؤقت ٣٠ ثانية لأول ٥ أسئلة، ٤٥ للخمسة اللي بعدهم، وبدون وقت في آخر ٥.",
+        "زر كتم للصوت، و«إجابة نهائية؟» قبل الحسم.",
+        "بدون إنترنت وبدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٢٦٦ سؤال والوسائل الأربعة شغالة، أوفلاين بالكامل."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+        "fileName": "trillion-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 45,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "trillion-v1.0",
+          "sizeBytes": 119672,
+          "sizeLabel": "117 كيلوبايت",
+          "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+          "fileName": "trillion-1.0.apk",
+          "date": "2026-12-26",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf45",
+      "name": "راحة بال 46",
+      "tagline": "ألغاز من غير وقت ولا خسارة",
+      "description": "٨ مراحل و٨٠ مستوى وخمسة أنواع ألغاز، من غير مؤقت ومن غير خسارة، وتقدمك محفوظ على جهازك.",
+      "category": "puzzles",
+      "icon": "icon-rahatbal.png",
+      "version": "1.1",
+      "versionCode": 2,
+      "sizeLabel": "181 كيلوبايت",
+      "sizeBytes": 185510,
+      "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+      "updated": "null",
+      "minAndroid": "5.0",
+      "package": "com.badr.rahatbal",
+      "features": [
+        "٨ مراحل و٨٠ مستوى.",
+        "٥ أنواع ألغاز.",
+        "بدون مؤقت وبدون خسارة.",
+        "تقدمك محفوظ على الجهاز.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.1",
+          "date": "null",
+          "notes": []
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+        "fileName": "rahatbal-1.1.apk"
+      },
+      "screenshots": [],
+      "order": 46,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.1",
+          "tag": "rahatbal-v1.1",
+          "sizeBytes": 185510,
+          "sizeLabel": "181 كيلوبايت",
+          "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+          "fileName": "rahatbal-1.1.apk",
+          "date": "null",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf46",
+      "name": "دفتر المحل 47",
+      "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
+      "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
+      "category": "tools",
+      "icon": "icon-daftar.png",
+      "version": "1.0.0",
+      "versionCode": 2003,
+      "sizeLabel": "34.5 ميجابايت",
+      "sizeBytes": 36203539,
+      "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+      "updated": "2026-12-28",
+      "minAndroid": "7.0",
+      "package": "com.mohamedbadr.dafr_el_mahall",
+      "features": [
+        "بيع وشراء ومخزون وتقارير.",
+        "بيانات مشفرة محفوظة على الجهاز، بدون سيرفر.",
+        "واجهة فاتحة وداكنة.",
+        "تفعيل لكل جهاز بمفتاح خاص."
+      ],
+      "permissions": [
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "قراءة باركود المنتجات بالكاميرا."
+        },
+        {
+          "name": "BLUETOOTH",
+          "label": "بلوتوث",
+          "why": "طباعة الفواتير على طابعة بلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_ADMIN",
+          "label": "إدارة البلوتوث",
+          "why": "الاتصال بطابعة البلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_CONNECT",
+          "label": "الاتصال بأجهزة بلوتوث",
+          "why": "إرسال الفاتورة للطابعة."
+        },
+        {
+          "name": "BLUETOOTH_SCAN",
+          "label": "البحث عن أجهزة بلوتوث",
+          "why": "اختيار الطابعة من قائمة الأجهزة القريبة."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق؛ الحسابات والبيانات كلها على الجهاز، والتطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول على الموقع: بيع وشراء ومخزون وتقارير، وبيانات مشفرة على الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+        "fileName": "dafr-el-mahall-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 47,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "daftar-v1.0.0",
+          "sizeBytes": 36203539,
+          "sizeLabel": "34.5 ميجابايت",
+          "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+          "fileName": "dafr-el-mahall-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "perf47",
+      "name": "البدر 48",
+      "tagline": "تطبيق أمان عربي",
+      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
+      "category": "security",
+      "icon": "icon-albader.png",
+      "package": "com.mohamedbadr.albader",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 7,
+      "sizeLabel": "26.8 ميجابايت",
+      "sizeBytes": 28095470,
+      "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+      "updated": "2026-12-28",
+      "order": 48,
+      "featured": false,
+      "features": [
+        "بيشتغل أونلاين",
+        "شغل في الخلفية"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.INTERNET",
+          "label": "الإنترنت",
+          "why": "عشان يجيب البيانات اللي محتاجها من النت."
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION",
+          "label": "الموقع التقريبي",
+          "why": "عشان يعرف منطقتك التقريبية."
+        },
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-28",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "albader-v1.2.0",
+          "sizeBytes": 28095470,
+          "sizeLabel": "26.8 ميجابايت",
+          "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+          "fileName": "upload-1798489852035-base.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+        "fileName": "upload-1798489852035-base.apk"
+      }
+    },
+    {
+      "id": "perf48",
+      "name": "درع البدر 49",
+      "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
+      "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
+      "category": "security",
+      "icon": "icon-dirbadr.png",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "sizeLabel": "13.1 ميجابايت",
+      "sizeBytes": 13702622,
+      "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+      "updated": "2026-12-28",
+      "minAndroid": "8.0",
+      "package": "com.mohamedbadr.dirbadr",
+      "features": [
+        "فحص سريع للتطبيقات، وفحص كامل للملفات وملفات APK، وفحص ملف واحد تختاره.",
+        "قاعدة توقيعات محلية فيها ٥٧٢٥ بصمة SHA-256، وتقدر تحدّثها باستيراد ملف توقيعات.",
+        "تحليل ٣٧ إذن خطر، ودرجة خطورة من ١٠٠ لكل تطبيق مع سبب مكتوب.",
+        "عزل الملفات المشبوهة، واسترجاعها أو حذفها، وقائمة استثناءات.",
+        "حماية ٢٤ ساعة بخدمة دائمة ترجع بعد إعادة التشغيل، تراقب التطبيقات الجديدة والتنزيلات، وفحص يومي.",
+        "مانع إعلانات محلي يحجب ٢٢٧ نطاق إعلانات وتتبع، مع قائمة سماح وحظر واستثناء تطبيقات وعداد.",
+        "أدوات جهاز: التطبيقات والأذونات، الملفات الكبيرة والمكررة، البطارية والحرارة، التخزين والرام، فحص إعدادات الأمان، مولد كلمات مرور، وخزنة ملفات مشفرة AES-256."
+      ],
+      "permissions": [
+        {
+          "name": "QUERY_ALL_PACKAGES",
+          "label": "رؤية التطبيقات المثبتة",
+          "why": "عشان يقدر يفحص التطبيقات ويعرض أذوناتها ودرجة خطورتها."
+        },
+        {
+          "name": "MANAGE_EXTERNAL_STORAGE",
+          "label": "الوصول للملفات",
+          "why": "فحص الملفات وملفات APK، وعزل المشبوه منها لما تطلب."
+        },
+        {
+          "name": "READ_EXTERNAL_STORAGE",
+          "label": "قراءة الملفات",
+          "why": "قراءة الملفات اللي بتفحصها (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "WRITE_EXTERNAL_STORAGE",
+          "label": "كتابة الملفات",
+          "why": "نقل الملف المشبوه لمجلد العزل (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "POST_NOTIFICATIONS",
+          "label": "الإشعارات",
+          "why": "إشعار الحماية الدائم وتنبيهات نتيجة الفحص."
+        },
+        {
+          "name": "FOREGROUND_SERVICE",
+          "label": "خدمة دائمة",
+          "why": "تشغيل الحماية ٢٤ ساعة من غير ما النظام يوقفها."
+        },
+        {
+          "name": "FOREGROUND_SERVICE_SPECIAL_USE",
+          "label": "نوع الخدمة الدائمة",
+          "why": "تصريح نوع الخدمة المطلوب من أندرويد ١٤ وما بعده."
+        },
+        {
+          "name": "RECEIVE_BOOT_COMPLETED",
+          "label": "العمل بعد إعادة التشغيل",
+          "why": "ترجع الحماية تلقائيًا بعد ما تشغّل الجهاز."
+        },
+        {
+          "name": "PACKAGE_USAGE_STATS",
+          "label": "إحصاءات الاستخدام",
+          "why": "معرفة التطبيقات المستخدمة حديثًا لترتيب الفحص (بتفعّله من إعدادات النظام)."
+        },
+        {
+          "name": "REQUEST_DELETE_PACKAGES",
+          "label": "طلب حذف تطبيق",
+          "why": "حذف ملف APK أو تطبيق بعد موافقتك."
+        },
+        {
+          "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+          "label": "استثناء البطارية",
+          "why": "منع النظام من إيقاف خدمة الحماية."
+        },
+        {
+          "name": "WAKE_LOCK",
+          "label": "منع السكون",
+          "why": "إكمال الفحص من غير ما يقطعه النظام."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق، لكن الفحص ومانع الإعلانات شغالين على الجهاز. التطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "تصريح VPN",
+          "label": "شبكة محلية (VPN)",
+          "why": "مانع الإعلانات بيعدّي DNS على الجهاز نفسه، وبيوافق عليه من شاشة النظام."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول: الفاحص، الحماية ٢٤ ساعة، مانع الإعلانات، وأدوات الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+        "fileName": "dirbadr-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 49,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "dirbadr-v1.0.0",
+          "sizeBytes": 13702622,
+          "sizeLabel": "13.1 ميجابايت",
+          "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+          "fileName": "dirbadr-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "perf49",
+      "name": "بدورة 50",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "category": "games",
+      "icon": "icon-badoura.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "3.4 ميجابايت",
+      "sizeBytes": 3558047,
+      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+      "updated": "2026-12-27",
+      "minAndroid": "5.0",
+      "package": "com.badr.badoura",
+      "features": [
+        "٤ عوالم و٦٠ مرحلة.",
+        "متجر وإعدادات جوه اللعبة.",
+        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
+        "٦٠ إطار في الثانية على المقاسات المختلفة.",
+        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
+        "قسم المطور باسم محمد بدر.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
+          ]
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "notes": [
+            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
+            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
+            "٦٠ إطار على كل المقاسات."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 50,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "badoura-v1.0",
+          "sizeBytes": 3558047,
+          "sizeLabel": "3.4 ميجابايت",
+          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+          "fileName": "badoura-1.0.apk",
+          "date": "2026-12-27",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf50",
+      "name": "من سيربح الترليون 51",
+      "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
+      "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
+      "category": "quiz",
+      "icon": "icon-trillion.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "117 كيلوبايت",
+      "sizeBytes": 119672,
+      "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+      "updated": "2026-12-26",
+      "minAndroid": "5.0",
+      "package": "com.badr.trillion",
+      "features": [
+        "٢٦٦ سؤال في الدين والتاريخ والجغرافيا والعلوم والرياضة والتكنولوجيا، بتُختار عشوائيًا من غير تكرار.",
+        "١٥ سؤال في الجولة، بصعوبة متدرجة.",
+        "سلّم جوائز من ١٠٠٠ لحد ترليون، ونقطتا أمان عند السؤال ٥ و١٠.",
+        "الوسائل الأربعة: حذف إجابتين، رأي الجمهور، الاتصال بصديق، تغيير السؤال.",
+        "مؤقت ٣٠ ثانية لأول ٥ أسئلة، ٤٥ للخمسة اللي بعدهم، وبدون وقت في آخر ٥.",
+        "زر كتم للصوت، و«إجابة نهائية؟» قبل الحسم.",
+        "بدون إنترنت وبدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٢٦٦ سؤال والوسائل الأربعة شغالة، أوفلاين بالكامل."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+        "fileName": "trillion-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 51,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "trillion-v1.0",
+          "sizeBytes": 119672,
+          "sizeLabel": "117 كيلوبايت",
+          "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+          "fileName": "trillion-1.0.apk",
+          "date": "2026-12-26",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf51",
+      "name": "راحة بال 52",
+      "tagline": "ألغاز من غير وقت ولا خسارة",
+      "description": "٨ مراحل و٨٠ مستوى وخمسة أنواع ألغاز، من غير مؤقت ومن غير خسارة، وتقدمك محفوظ على جهازك.",
+      "category": "puzzles",
+      "icon": "icon-rahatbal.png",
+      "version": "1.1",
+      "versionCode": 2,
+      "sizeLabel": "181 كيلوبايت",
+      "sizeBytes": 185510,
+      "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+      "updated": "null",
+      "minAndroid": "5.0",
+      "package": "com.badr.rahatbal",
+      "features": [
+        "٨ مراحل و٨٠ مستوى.",
+        "٥ أنواع ألغاز.",
+        "بدون مؤقت وبدون خسارة.",
+        "تقدمك محفوظ على الجهاز.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.1",
+          "date": "null",
+          "notes": []
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+        "fileName": "rahatbal-1.1.apk"
+      },
+      "screenshots": [],
+      "order": 52,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.1",
+          "tag": "rahatbal-v1.1",
+          "sizeBytes": 185510,
+          "sizeLabel": "181 كيلوبايت",
+          "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+          "fileName": "rahatbal-1.1.apk",
+          "date": "null",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf52",
+      "name": "دفتر المحل 53",
+      "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
+      "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
+      "category": "tools",
+      "icon": "icon-daftar.png",
+      "version": "1.0.0",
+      "versionCode": 2003,
+      "sizeLabel": "34.5 ميجابايت",
+      "sizeBytes": 36203539,
+      "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+      "updated": "2026-12-28",
+      "minAndroid": "7.0",
+      "package": "com.mohamedbadr.dafr_el_mahall",
+      "features": [
+        "بيع وشراء ومخزون وتقارير.",
+        "بيانات مشفرة محفوظة على الجهاز، بدون سيرفر.",
+        "واجهة فاتحة وداكنة.",
+        "تفعيل لكل جهاز بمفتاح خاص."
+      ],
+      "permissions": [
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "قراءة باركود المنتجات بالكاميرا."
+        },
+        {
+          "name": "BLUETOOTH",
+          "label": "بلوتوث",
+          "why": "طباعة الفواتير على طابعة بلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_ADMIN",
+          "label": "إدارة البلوتوث",
+          "why": "الاتصال بطابعة البلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_CONNECT",
+          "label": "الاتصال بأجهزة بلوتوث",
+          "why": "إرسال الفاتورة للطابعة."
+        },
+        {
+          "name": "BLUETOOTH_SCAN",
+          "label": "البحث عن أجهزة بلوتوث",
+          "why": "اختيار الطابعة من قائمة الأجهزة القريبة."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق؛ الحسابات والبيانات كلها على الجهاز، والتطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول على الموقع: بيع وشراء ومخزون وتقارير، وبيانات مشفرة على الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+        "fileName": "dafr-el-mahall-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 53,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "daftar-v1.0.0",
+          "sizeBytes": 36203539,
+          "sizeLabel": "34.5 ميجابايت",
+          "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+          "fileName": "dafr-el-mahall-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "perf53",
+      "name": "البدر 54",
+      "tagline": "تطبيق أمان عربي",
+      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
+      "category": "security",
+      "icon": "icon-albader.png",
+      "package": "com.mohamedbadr.albader",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 7,
+      "sizeLabel": "26.8 ميجابايت",
+      "sizeBytes": 28095470,
+      "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+      "updated": "2026-12-28",
+      "order": 54,
+      "featured": false,
+      "features": [
+        "بيشتغل أونلاين",
+        "شغل في الخلفية"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.INTERNET",
+          "label": "الإنترنت",
+          "why": "عشان يجيب البيانات اللي محتاجها من النت."
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION",
+          "label": "الموقع التقريبي",
+          "why": "عشان يعرف منطقتك التقريبية."
+        },
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-28",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "albader-v1.2.0",
+          "sizeBytes": 28095470,
+          "sizeLabel": "26.8 ميجابايت",
+          "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+          "fileName": "upload-1798489852035-base.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+        "fileName": "upload-1798489852035-base.apk"
+      }
+    },
+    {
+      "id": "perf54",
+      "name": "درع البدر 55",
+      "tagline": "فاحص فيروسات وحماية ٢٤ ساعة بدون إنترنت",
+      "description": "تطبيق حماية عربي يشتغل على الجهاز نفسه: فحص سريع وكامل وملف محدد، قاعدة توقيعات SHA-256 محلية، تحليل أذونات كل تطبيق بدرجة خطورة، عزل الملفات المشبوهة، ومانع إعلانات محلي بدون أي سيرفر.",
+      "category": "security",
+      "icon": "icon-dirbadr.png",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "sizeLabel": "13.1 ميجابايت",
+      "sizeBytes": 13702622,
+      "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+      "updated": "2026-12-28",
+      "minAndroid": "8.0",
+      "package": "com.mohamedbadr.dirbadr",
+      "features": [
+        "فحص سريع للتطبيقات، وفحص كامل للملفات وملفات APK، وفحص ملف واحد تختاره.",
+        "قاعدة توقيعات محلية فيها ٥٧٢٥ بصمة SHA-256، وتقدر تحدّثها باستيراد ملف توقيعات.",
+        "تحليل ٣٧ إذن خطر، ودرجة خطورة من ١٠٠ لكل تطبيق مع سبب مكتوب.",
+        "عزل الملفات المشبوهة، واسترجاعها أو حذفها، وقائمة استثناءات.",
+        "حماية ٢٤ ساعة بخدمة دائمة ترجع بعد إعادة التشغيل، تراقب التطبيقات الجديدة والتنزيلات، وفحص يومي.",
+        "مانع إعلانات محلي يحجب ٢٢٧ نطاق إعلانات وتتبع، مع قائمة سماح وحظر واستثناء تطبيقات وعداد.",
+        "أدوات جهاز: التطبيقات والأذونات، الملفات الكبيرة والمكررة، البطارية والحرارة، التخزين والرام، فحص إعدادات الأمان، مولد كلمات مرور، وخزنة ملفات مشفرة AES-256."
+      ],
+      "permissions": [
+        {
+          "name": "QUERY_ALL_PACKAGES",
+          "label": "رؤية التطبيقات المثبتة",
+          "why": "عشان يقدر يفحص التطبيقات ويعرض أذوناتها ودرجة خطورتها."
+        },
+        {
+          "name": "MANAGE_EXTERNAL_STORAGE",
+          "label": "الوصول للملفات",
+          "why": "فحص الملفات وملفات APK، وعزل المشبوه منها لما تطلب."
+        },
+        {
+          "name": "READ_EXTERNAL_STORAGE",
+          "label": "قراءة الملفات",
+          "why": "قراءة الملفات اللي بتفحصها (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "WRITE_EXTERNAL_STORAGE",
+          "label": "كتابة الملفات",
+          "why": "نقل الملف المشبوه لمجلد العزل (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "POST_NOTIFICATIONS",
+          "label": "الإشعارات",
+          "why": "إشعار الحماية الدائم وتنبيهات نتيجة الفحص."
+        },
+        {
+          "name": "FOREGROUND_SERVICE",
+          "label": "خدمة دائمة",
+          "why": "تشغيل الحماية ٢٤ ساعة من غير ما النظام يوقفها."
+        },
+        {
+          "name": "FOREGROUND_SERVICE_SPECIAL_USE",
+          "label": "نوع الخدمة الدائمة",
+          "why": "تصريح نوع الخدمة المطلوب من أندرويد ١٤ وما بعده."
+        },
+        {
+          "name": "RECEIVE_BOOT_COMPLETED",
+          "label": "العمل بعد إعادة التشغيل",
+          "why": "ترجع الحماية تلقائيًا بعد ما تشغّل الجهاز."
+        },
+        {
+          "name": "PACKAGE_USAGE_STATS",
+          "label": "إحصاءات الاستخدام",
+          "why": "معرفة التطبيقات المستخدمة حديثًا لترتيب الفحص (بتفعّله من إعدادات النظام)."
+        },
+        {
+          "name": "REQUEST_DELETE_PACKAGES",
+          "label": "طلب حذف تطبيق",
+          "why": "حذف ملف APK أو تطبيق بعد موافقتك."
+        },
+        {
+          "name": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+          "label": "استثناء البطارية",
+          "why": "منع النظام من إيقاف خدمة الحماية."
+        },
+        {
+          "name": "WAKE_LOCK",
+          "label": "منع السكون",
+          "why": "إكمال الفحص من غير ما يقطعه النظام."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق، لكن الفحص ومانع الإعلانات شغالين على الجهاز. التطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "تصريح VPN",
+          "label": "شبكة محلية (VPN)",
+          "why": "مانع الإعلانات بيعدّي DNS على الجهاز نفسه، وبيوافق عليه من شاشة النظام."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول: الفاحص، الحماية ٢٤ ساعة، مانع الإعلانات، وأدوات الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+        "fileName": "dirbadr-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 55,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "dirbadr-v1.0.0",
+          "sizeBytes": 13702622,
+          "sizeLabel": "13.1 ميجابايت",
+          "sha256": "c3e2d626e8673dad8ce6b53475968a34ecfab05cea03f00ed3e17e960011e366",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/dirbadr-v1.0.0/dirbadr-1.0.0.apk",
+          "fileName": "dirbadr-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "perf55",
+      "name": "بدورة 56",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٦٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "category": "games",
+      "icon": "icon-badoura.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "3.4 ميجابايت",
+      "sizeBytes": 3558047,
+      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+      "updated": "2026-12-27",
+      "minAndroid": "5.0",
+      "package": "com.badr.badoura",
+      "features": [
+        "٤ عوالم و٦٠ مرحلة.",
+        "متجر وإعدادات جوه اللعبة.",
+        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
+        "٦٠ إطار في الثانية على المقاسات المختلفة.",
+        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
+        "قسم المطور باسم محمد بدر.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
+          ]
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "notes": [
+            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
+            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
+            "٦٠ إطار على كل المقاسات."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 56,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "badoura-v1.0",
+          "sizeBytes": 3558047,
+          "sizeLabel": "3.4 ميجابايت",
+          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/badoura-v1.0/badoura-1.0.apk",
+          "fileName": "badoura-1.0.apk",
+          "date": "2026-12-27",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf56",
+      "name": "من سيربح الترليون 57",
+      "tagline": "مسابقة عربية — ٢٦٦ سؤال وسلّم جوائز لترليون",
+      "description": "لعبة مسابقات عربية: ١٥ سؤال بصعوبة متدرجة، سلّم جوائز من ألف لترليون، نقطتا أمان، وأربع وسائل مساعدة. أوفلاين بالكامل.",
+      "category": "quiz",
+      "icon": "icon-trillion.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "117 كيلوبايت",
+      "sizeBytes": 119672,
+      "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+      "updated": "2026-12-26",
+      "minAndroid": "5.0",
+      "package": "com.badr.trillion",
+      "features": [
+        "٢٦٦ سؤال في الدين والتاريخ والجغرافيا والعلوم والرياضة والتكنولوجيا، بتُختار عشوائيًا من غير تكرار.",
+        "١٥ سؤال في الجولة، بصعوبة متدرجة.",
+        "سلّم جوائز من ١٠٠٠ لحد ترليون، ونقطتا أمان عند السؤال ٥ و١٠.",
+        "الوسائل الأربعة: حذف إجابتين، رأي الجمهور، الاتصال بصديق، تغيير السؤال.",
+        "مؤقت ٣٠ ثانية لأول ٥ أسئلة، ٤٥ للخمسة اللي بعدهم، وبدون وقت في آخر ٥.",
+        "زر كتم للصوت، و«إجابة نهائية؟» قبل الحسم.",
+        "بدون إنترنت وبدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٢٦٦ سؤال والوسائل الأربعة شغالة، أوفلاين بالكامل."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+        "fileName": "trillion-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 57,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "trillion-v1.0",
+          "sizeBytes": 119672,
+          "sizeLabel": "117 كيلوبايت",
+          "sha256": "781bbdd782854975a489e07d5c01f178d26f3c3f49ea256ba0a1ac74fc2d331f",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/trillion-v1.0/trillion-1.0.apk",
+          "fileName": "trillion-1.0.apk",
+          "date": "2026-12-26",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf57",
+      "name": "راحة بال 58",
+      "tagline": "ألغاز من غير وقت ولا خسارة",
+      "description": "٨ مراحل و٨٠ مستوى وخمسة أنواع ألغاز، من غير مؤقت ومن غير خسارة، وتقدمك محفوظ على جهازك.",
+      "category": "puzzles",
+      "icon": "icon-rahatbal.png",
+      "version": "1.1",
+      "versionCode": 2,
+      "sizeLabel": "181 كيلوبايت",
+      "sizeBytes": 185510,
+      "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+      "updated": "null",
+      "minAndroid": "5.0",
+      "package": "com.badr.rahatbal",
+      "features": [
+        "٨ مراحل و٨٠ مستوى.",
+        "٥ أنواع ألغاز.",
+        "بدون مؤقت وبدون خسارة.",
+        "تقدمك محفوظ على الجهاز.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.1",
+          "date": "null",
+          "notes": []
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+        "fileName": "rahatbal-1.1.apk"
+      },
+      "screenshots": [],
+      "order": 58,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.1",
+          "tag": "rahatbal-v1.1",
+          "sizeBytes": 185510,
+          "sizeLabel": "181 كيلوبايت",
+          "sha256": "efcbd935367c489c2465e397add8eee913ef06d6b3b6d303648647cb34c700c8",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/rahatbal-v1.1/rahatbal-1.1.apk",
+          "fileName": "rahatbal-1.1.apk",
+          "date": "null",
+          "minAndroid": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "perf58",
+      "name": "دفتر المحل 59",
+      "tagline": "حسابات محل بدون إنترنت، وبياناتك مشفرة",
+      "description": "تطبيق محاسبة للمحلات: بيع وشراء ومخزون وتقارير، بيشتغل بدون إنترنت، وبيحفظ بياناتك مشفرة على الجهاز، وتفعيل لكل جهاز.",
+      "category": "tools",
+      "icon": "icon-daftar.png",
+      "version": "1.0.0",
+      "versionCode": 2003,
+      "sizeLabel": "34.5 ميجابايت",
+      "sizeBytes": 36203539,
+      "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+      "updated": "2026-12-28",
+      "minAndroid": "7.0",
+      "package": "com.mohamedbadr.dafr_el_mahall",
+      "features": [
+        "بيع وشراء ومخزون وتقارير.",
+        "بيانات مشفرة محفوظة على الجهاز، بدون سيرفر.",
+        "واجهة فاتحة وداكنة.",
+        "تفعيل لكل جهاز بمفتاح خاص."
+      ],
+      "permissions": [
+        {
+          "name": "CAMERA",
+          "label": "الكاميرا",
+          "why": "قراءة باركود المنتجات بالكاميرا."
+        },
+        {
+          "name": "BLUETOOTH",
+          "label": "بلوتوث",
+          "why": "طباعة الفواتير على طابعة بلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_ADMIN",
+          "label": "إدارة البلوتوث",
+          "why": "الاتصال بطابعة البلوتوث (لإصدارات أندرويد الأقدم)."
+        },
+        {
+          "name": "BLUETOOTH_CONNECT",
+          "label": "الاتصال بأجهزة بلوتوث",
+          "why": "إرسال الفاتورة للطابعة."
+        },
+        {
+          "name": "BLUETOOTH_SCAN",
+          "label": "البحث عن أجهزة بلوتوث",
+          "why": "اختيار الطابعة من قائمة الأجهزة القريبة."
+        },
+        {
+          "name": "INTERNET",
+          "label": "الإنترنت",
+          "why": "معلَن في التطبيق؛ الحسابات والبيانات كلها على الجهاز، والتطبيق ما بيرسلش بياناتك لأي سيرفر."
+        },
+        {
+          "name": "ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "معرفة حالة الاتصال."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": [
+            "الإصدار الأول على الموقع: بيع وشراء ومخزون وتقارير، وبيانات مشفرة على الجهاز."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+        "fileName": "dafr-el-mahall-1.0.0.apk"
+      },
+      "screenshots": [],
+      "order": 59,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "daftar-v1.0.0",
+          "sizeBytes": 36203539,
+          "sizeLabel": "34.5 ميجابايت",
+          "sha256": "849742a0b88a43412c28d3b91b526978c39d38ed9f686a49d2ffd162dc540ebb",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/daftar-v1.0.0/dafr-el-mahall-1.0.0.apk",
+          "fileName": "dafr-el-mahall-1.0.0.apk",
+          "date": "2026-12-28",
+          "minAndroid": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "perf59",
+      "name": "البدر 60",
+      "tagline": "تطبيق أمان عربي",
+      "description": "«البدر» تطبيق القرآن الكريم كامل صوت وكتابه واحاديث",
+      "category": "security",
+      "icon": "icon-albader.png",
+      "package": "com.mohamedbadr.albader",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 7,
+      "sizeLabel": "26.8 ميجابايت",
+      "sizeBytes": 28095470,
+      "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+      "updated": "2026-12-28",
+      "order": 60,
+      "featured": false,
+      "features": [
+        "بيشتغل أونلاين",
+        "شغل في الخلفية"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.INTERNET",
+          "label": "الإنترنت",
+          "why": "عشان يجيب البيانات اللي محتاجها من النت."
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION",
+          "label": "الموقع التقريبي",
+          "why": "عشان يعرف منطقتك التقريبية."
+        },
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-28",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "albader-v1.2.0",
+          "sizeBytes": 28095470,
+          "sizeLabel": "26.8 ميجابايت",
+          "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
+          "fileName": "upload-1798489852035-base.apk",
+          "date": "2026-12-28",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
         "fileName": "upload-1798489852035-base.apk"
       }
     }
