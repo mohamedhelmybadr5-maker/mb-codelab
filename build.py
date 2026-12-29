@@ -15,7 +15,7 @@ APP_URL = SITE_BASE + "/app/"          # لينك قصير: /app/<id>
 ICON_RE = re.compile(r"^[A-Za-z0-9._-]+\.(png|jpg|jpeg|webp)$")
 CSS_V = "19"
 THEME_V = "6"
-SITE_V = "17"
+SITE_V = "18"
 
 ICONS = {
     "download": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>',

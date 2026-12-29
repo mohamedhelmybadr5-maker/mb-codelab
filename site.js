@@ -571,7 +571,12 @@
         canonLink = el('link', { attrs: { rel: 'canonical' } });
         document.head.appendChild(canonLink);
       }
-      canonLink.setAttribute('href', SITE_CANONICAL + 'app/' + encodeURIComponent(app.id));
+      var canonTarget = SITE_CANONICAL + 'app/' + encodeURIComponent(app.id);
+      canonLink.setAttribute('href', canonTarget);
+      /* لو الصفحة الثابتة لسه مش متولّدة (تطبيق جديد)، الكانونيكال يرجع للّينك الحالي */
+      fetch(appHref(app.id), { method: 'HEAD', credentials: 'omit', cache: 'no-store' }).then(function (r) {
+        if (!r || !r.ok) { canonLink.setAttribute('href', location.href.split('#')[0]); }
+      }).catch(function () { canonLink.setAttribute('href', location.href.split('#')[0]); });
       var desc = document.querySelector('meta[name="description"]');
       if (desc) { desc.setAttribute('content', app.tagline); }
       clear(host);
