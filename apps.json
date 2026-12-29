@@ -495,15 +495,15 @@
           "sizeBytes": 28095470,
           "sizeLabel": "26.8 ميجابايت",
           "sha256": "b78c0492b7cf252d63f44f9e62d354895b0627b448584f8900f264f01fe35028",
-          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
-          "fileName": "upload-1798489852035-base.apk",
+          "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/albader-1.2.0.apk",
+          "fileName": "albader-1.2.0.apk",
           "date": "2026-12-28",
           "minAndroid": "8.0"
         }
       ],
       "download": {
-        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/upload-1798489852035-base.apk",
-        "fileName": "upload-1798489852035-base.apk"
+        "url": "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/albader-v1.2.0/albader-1.2.0.apk",
+        "fileName": "albader-1.2.0.apk"
       }
     }
   ],
