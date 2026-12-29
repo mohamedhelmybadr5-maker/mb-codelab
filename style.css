@@ -390,10 +390,10 @@ body.has-dl-bar{padding-bottom:96px}
 
 /* share */
 .share-wrap{position:relative;display:inline-flex}
-.share-menu{position:absolute;inset-inline-start:0;top:calc(100% + 8px);z-index:40;display:flex;flex-direction:column;gap:2px;
+.share-menu{position:absolute;inset-inline:0;top:calc(100% + 8px);z-index:40;display:flex;flex-direction:column;gap:2px;
   padding:8px;border-radius:14px;background:var(--surface);border:1px solid var(--border-strong);box-shadow:var(--shadow);min-width:180px}
 .share-menu[hidden]{display:none}
-.share-menu a,.share-menu button{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:10px;font:inherit;font-weight:700;
+.share-menu a,.share-menu button{display:flex;align-items:center;justify-content:flex-start;gap:8px;padding:10px 14px;border-radius:10px;font:inherit;font-weight:700;
   font-size:.9rem;color:var(--text);background:none;border:0;text-align:start;cursor:pointer;text-decoration:none;white-space:nowrap}
 .share-menu a:hover,.share-menu button:hover{background:var(--accent-soft);color:var(--accent)}
 .detail-cta .share-wrap .btn{width:100%}

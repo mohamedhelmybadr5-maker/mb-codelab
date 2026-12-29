@@ -13,7 +13,7 @@ SITE_BASE = "https://mb-codelab.pages.dev"
 RELEASE_BASE = "https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/"
 APP_URL = SITE_BASE + "/app/"          # لينك قصير: /app/<id>
 ICON_RE = re.compile(r"^[A-Za-z0-9._-]+\.(png|jpg|jpeg|webp)$")
-CSS_V = "19"
+CSS_V = "20"
 THEME_V = "6"
 SITE_V = "18"
 
