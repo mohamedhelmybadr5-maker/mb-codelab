@@ -33,70 +33,6 @@
   ],
   "apps": [
     {
-      "id": "badoura",
-      "name": "بدورة",
-      "tagline": "لعبة قفز عربية — ٤ عوالم و٨٠ مرحلة",
-      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٨٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
-      "category": "games",
-      "icon": "icon-badoura.png",
-      "version": "1.0",
-      "versionCode": 1,
-      "sizeLabel": "3.4 ميجابايت",
-      "sizeBytes": 3558047,
-      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
-      "updated": "2026-12-27",
-      "minAndroid": "5.0",
-      "package": "com.badr.badoura",
-      "features": [
-        "٤ عوالم و٦٠ مرحلة.",
-        "متجر وإعدادات جوه اللعبة.",
-        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
-        "٦٠ إطار في الثانية على المقاسات المختلفة.",
-        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
-        "قسم المطور باسم محمد بدر.",
-        "بدون أي صلاحيات."
-      ],
-      "permissions": [],
-      "changelog": [
-        {
-          "version": "1.0",
-          "date": "2026-12-26",
-          "notes": [
-            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
-          ]
-        },
-        {
-          "version": "1.0",
-          "date": "2026-12-27",
-          "notes": [
-            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
-            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
-            "٦٠ إطار على كل المقاسات."
-          ]
-        }
-      ],
-      "download": {
-        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/badoura-v1.0\/badoura-1.0.apk",
-        "fileName": "badoura-1.0.apk"
-      },
-      "screenshots": [],
-      "order": 1,
-      "featured": false,
-      "versions": [
-        {
-          "version": "1.0",
-          "tag": "badoura-v1.0",
-          "sizeBytes": 3558047,
-          "sizeLabel": "3.4 ميجابايت",
-          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
-          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/badoura-v1.0\/badoura-1.0.apk",
-          "fileName": "badoura-1.0.apk",
-          "date": "2026-12-27",
-          "minAndroid": "5.0"
-        }
-      ]
-    },
-    {
       "id": "dirbadr",
       "name": "درع البدر",
       "tagline": "فحص فيروسات وتنظيف للجهاز — بدون إنترنت",
@@ -211,7 +147,7 @@
         "fileName": "dirbadr-1.0.0.apk"
       },
       "screenshots": [],
-      "order": 2,
+      "order": 1,
       "featured": false,
       "versions": [
         {
@@ -224,6 +160,70 @@
           "fileName": "dirbadr-1.0.0.apk",
           "date": "2026-12-28",
           "minAndroid": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "badoura",
+      "name": "بدورة",
+      "tagline": "لعبة قفز عربية — ٤ عوالم و٨٠ مرحلة",
+      "description": "لعبة منصات بتحكم بسيط: ٤ عوالم و٨٠ مرحلة، متجر وإعدادات، ورسومات متولّدة مخصوص للعبة. نفس الملف بيشتغل على التليفون والتابلت.",
+      "category": "games",
+      "icon": "icon-badoura.png",
+      "version": "1.0",
+      "versionCode": 1,
+      "sizeLabel": "3.4 ميجابايت",
+      "sizeBytes": 3558047,
+      "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+      "updated": "2026-12-27",
+      "minAndroid": "5.0",
+      "package": "com.badr.badoura",
+      "features": [
+        "٤ عوالم و٦٠ مرحلة.",
+        "متجر وإعدادات جوه اللعبة.",
+        "الكاميرا في نص الشاشة والتحكم متظبط على الموبايل والتابلت.",
+        "٦٠ إطار في الثانية على المقاسات المختلفة.",
+        "رسومات متولّدة مخصوص للعبة، مش منسوخة من حد.",
+        "قسم المطور باسم محمد بدر.",
+        "بدون أي صلاحيات."
+      ],
+      "permissions": [],
+      "changelog": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26",
+          "notes": [
+            "الإصدار الأول: ٤ عوالم و٦٠ مرحلة، متجر وإعدادات."
+          ]
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-27",
+          "notes": [
+            "إصلاح الكاميرا على التابلت: اللاعب بقى في نص الشاشة بدل ما كان ملزوق تحت.",
+            "ضبط التحكم والأزرار والمراحل وخط النهاية.",
+            "٦٠ إطار على كل المقاسات."
+          ]
+        }
+      ],
+      "download": {
+        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/badoura-v1.0\/badoura-1.0.apk",
+        "fileName": "badoura-1.0.apk"
+      },
+      "screenshots": [],
+      "order": 2,
+      "featured": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "tag": "badoura-v1.0",
+          "sizeBytes": 3558047,
+          "sizeLabel": "3.4 ميجابايت",
+          "sha256": "a9251adc7bca06b8c7bd866e5d86c4a9d24a2c4a7bbdca7c242ca025072a5252",
+          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/badoura-v1.0\/badoura-1.0.apk",
+          "fileName": "badoura-1.0.apk",
+          "date": "2026-12-27",
+          "minAndroid": "5.0"
         }
       ]
     },
