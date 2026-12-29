@@ -360,8 +360,8 @@ def build_sitemap(data, written):
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     updated = clean((data.get("site") or {}).get("updated")) or "2026-12-30"
-    for path, prio in [("/", "1.0"), ("/apps.html", "0.9"), ("/install.html", "0.6"),
-                       ("/privacy.html", "0.4"), ("/developer.html", "0.5")]:
+    for path, prio in [("/", "1.0"), ("/apps", "0.9"), ("/install", "0.6"),
+                       ("/privacy", "0.4"), ("/developer", "0.5")]:
         lines.append(f"  <url><loc>{SITE_BASE}{path}</loc><lastmod>{updated}</lastmod>"
                      f"<changefreq>weekly</changefreq><priority>{prio}</priority></url>")
     for app, _ in written:
