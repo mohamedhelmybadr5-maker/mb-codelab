@@ -1,0 +1,6 @@
+# GitHub Pages build settings.
+# These files are repository documentation, not part of the published site.
+exclude:
+  - README.md
+  - .gitignore
+  - BUILD-NOTES.md
