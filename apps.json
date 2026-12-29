@@ -685,27 +685,6 @@
         "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/weather-v1.0.0\/upload-1798552986381-base.apk",
         "fileName": "upload-1798552986381-base.apk"
       }
-    },
-    {
-      "id": "zz-btntest",
-      "name": "اختبار الأزرار",
-      "tagline": "تطبيق اختبار مؤقت",
-      "description": "تطبيق اختبار مؤقت للأزرار",
-      "category": "islamic",
-      "package": "com.badr.zzbtntest",
-      "minAndroid": "8.0",
-      "version": "9.9.9",
-      "versionCode": 9,
-      "sizeLabel": "1 كيلوبايت",
-      "sizeBytes": 1000,
-      "updated": "2026-12-30",
-      "order": 9,
-      "featured": false,
-      "features": [],
-      "permissions": [],
-      "changelog": [],
-      "screenshots": [],
-      "versions": []
     }
   ],
   "hidden": []
