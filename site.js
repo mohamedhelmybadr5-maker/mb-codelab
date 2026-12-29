@@ -3,6 +3,14 @@
   'use strict';
 
   var RELEASE_BASE = 'https://github.com/mohamedhelmybadr5-maker/mb-codelab/releases/download/';
+  /* المسار الأساسي للموقع — بيشتغل على الدومين الرئيسي وعلى نسخة /mb-codelab/ */
+  var BASE = (function () {
+    var s = document.currentScript;
+    if (s && s.src) { return s.src.split('?')[0].replace(/[^\/]*$/, ''); }
+    return location.origin + '/';
+  })();
+  var SITE_CANONICAL = 'https://mb-codelab.pages.dev/';
+  function appHref(id) { return BASE + 'app/' + encodeURIComponent(id); }
   var MAX_APK_BYTES = 200 * 1024 * 1024;
 
   /* ---------- tiny DOM helpers (text only, never HTML from data) ---------- */
@@ -45,6 +53,7 @@
     list: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>',
     clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
     warn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4 2.8 20h18.4z"/><path d="M12 10v4M12 17h.01"/></svg>',
+    share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.6 6.8-4M8.6 13.4l6.8 4"/></svg>',
     key: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="4"/><path d="m11 11 9 9M17 17l2-2M14 14l2-2"/></svg>'
   };
 
@@ -55,6 +64,41 @@
   }
 
   function clear(node) { while (node.firstChild) { node.removeChild(node.firstChild); } }
+
+  /* ---------- share ---------- */
+  function wireShare(name, url) {
+    var btn = document.getElementById('share-btn');
+    var menu = document.getElementById('share-menu');
+    if (!btn) { return; }
+    var text = name + ' — ' + url;
+    var wa = document.getElementById('share-wa');
+    var fb = document.getElementById('share-fb');
+    var cp = document.getElementById('share-copy');
+    if (wa) { wa.setAttribute('href', 'https://wa.me/?text=' + encodeURIComponent(text)); }
+    if (fb) { fb.setAttribute('href', 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url)); }
+    function close() { if (menu) { menu.hidden = true; } btn.setAttribute('aria-expanded', 'false'); }
+    function open() { if (menu) { menu.hidden = false; } btn.setAttribute('aria-expanded', 'true'); }
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (navigator.share) {
+        navigator.share({ title: name, text: name, url: url }).catch(function () { open(); });
+        return;
+      }
+      if (menu && menu.hidden) { open(); } else { close(); }
+    });
+    if (cp) {
+      cp.addEventListener('click', function () {
+        var done = function () { cp.textContent = 'تم نسخ اللينك'; close(); };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(done, function () {});
+        }
+      });
+    }
+    document.addEventListener('click', function (e) {
+      if (menu && !menu.hidden && !menu.contains(e.target) && e.target !== btn && !btn.contains(e.target)) { close(); }
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close(); } });
+  }
 
   /* ---------- theme ---------- */
   var root = document.documentElement;
@@ -125,7 +169,7 @@
 
   /* ---------- data ---------- */
   function loadData() {
-    return fetch('apps.json', { credentials: 'omit', cache: 'no-cache' })
+    return fetch(BASE + 'apps.json', { credentials: 'omit', cache: 'no-cache' })
       .then(function (r) {
         if (!r.ok) { throw new Error('HTTP ' + r.status); }
         return r.json();
@@ -133,7 +177,7 @@
   }
 
   function loadSite() {
-    return fetch('site.json', { credentials: 'omit', cache: 'no-cache' })
+    return fetch(BASE + 'site.json', { credentials: 'omit', cache: 'no-cache' })
       .then(function (r) {
         if (!r.ok) { throw new Error('HTTP ' + r.status); }
         return r.json();
@@ -340,7 +384,7 @@
     card.appendChild(action);
     card.appendChild(el('a', {
       className: 'card-link',
-      attrs: { href: 'app.html?id=' + encodeURIComponent(app.id), 'aria-label': 'تفاصيل ' + app.name }
+      attrs: { href: appHref(app.id), 'aria-label': 'تفاصيل ' + app.name }
     }));
     return card;
   }
@@ -497,6 +541,15 @@
     if (!host) { return; }
     var params = new URLSearchParams(window.location.search);
     var id = params.get('id');
+    var staticId = host.getAttribute('data-app-id');
+    if (staticId && !id) {
+      /* الصفحة الثابتة متولّدة بالكامل في HTML — بنوصل المشاركة بس ونحط الكانونيكال */
+      var canon = document.querySelector('link[rel="canonical"]');
+      if (canon) { canon.setAttribute('href', SITE_CANONICAL + 'app/' + encodeURIComponent(staticId)); }
+      var h1 = host.querySelector('h1');
+      wireShare(h1 ? h1.textContent : document.title, appHref(staticId));
+      return;
+    }
 
     Promise.all([loadData(), loadCounts()]).then(function (pair) {
       var data = pair[0];
@@ -512,13 +565,28 @@
         ]));
         return;
       }
-      document.title = app.name + ' — MB CodeLab';
+      document.title = app.name + ' — تحميل APK | MB CodeLab';
+      var canonLink = document.querySelector('link[rel="canonical"]');
+      if (!canonLink) {
+        canonLink = el('link', { attrs: { rel: 'canonical' } });
+        document.head.appendChild(canonLink);
+      }
+      canonLink.setAttribute('href', SITE_CANONICAL + 'app/' + encodeURIComponent(app.id));
       var desc = document.querySelector('meta[name="description"]');
       if (desc) { desc.setAttribute('content', app.tagline); }
       clear(host);
 
       var url = appDownload(app);
-      var cta = el('div', { className: 'detail-cta' }, [downloadButton(app, true)]);
+      var shareWrap = el('div', { className: 'share-wrap' }, [
+        el('button', { className: 'btn btn-ghost', attrs: { id: 'share-btn', type: 'button', 'aria-haspopup': 'true', 'aria-expanded': 'false' } },
+          [svg(ICONS.share), document.createTextNode('مشاركة التطبيق')]),
+        el('div', { className: 'share-menu', attrs: { id: 'share-menu', hidden: 'hidden' } }, [
+          el('a', { text: 'واتساب', attrs: { id: 'share-wa', href: '#', target: '_blank', rel: 'noopener noreferrer' } }),
+          el('a', { text: 'فيسبوك', attrs: { id: 'share-fb', href: '#', target: '_blank', rel: 'noopener noreferrer' } }),
+          el('button', { text: 'نسخ اللينك', attrs: { type: 'button', id: 'share-copy' } })
+        ])
+      ]);
+      var cta = el('div', { className: 'detail-cta' }, [downloadButton(app, true), shareWrap]);
       if (!url) {
         cta.appendChild(el('small', { text: 'لسه مش منشور للتحميل' }));
       }
@@ -538,6 +606,7 @@
         cta
       ]);
       host.appendChild(hero);
+      wireShare(app.name, appHref(app.id));
 
       if (url) {
         var bar = el('div', { className: 'dl-bar' }, [

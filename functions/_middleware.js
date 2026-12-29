@@ -1,5 +1,5 @@
 // Only serves the public site. Repo housekeeping files are never served.
-const BLOCKED = new Set(['/.gitignore', '/README.md', '/_headers', '/_redirects', '/_config.yml', '/BUILD-NOTES.md', '/functions/_middleware.js']);
+const BLOCKED = new Set(['/.gitignore', '/README.md', '/_headers', '/_redirects', '/_config.yml', '/BUILD-NOTES.md', '/build.py', '/functions/_middleware.js']);
 
 export async function onRequest(context) {
   const { pathname } = new URL(context.request.url);

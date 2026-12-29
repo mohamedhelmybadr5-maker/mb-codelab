@@ -4,3 +4,6 @@ exclude:
   - README.md
   - .gitignore
   - BUILD-NOTES.md
+  - build.py
+  - assets
+  - .github
