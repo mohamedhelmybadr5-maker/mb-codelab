@@ -66,11 +66,16 @@
     btn.setAttribute('aria-label', light ? 'الوضع الداكن' : 'الوضع الفاتح');
     btn.setAttribute('title', light ? 'الوضع الداكن' : 'الوضع الفاتح');
   }
+  function paintMeta() {
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) { m.setAttribute('content', root.getAttribute('data-theme') === 'light' ? '#f6f9fc' : '#080c12'); }
+  }
   function toggleTheme() {
     var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
     root.setAttribute('data-theme', next);
     try { window.localStorage.setItem('mbc-theme', next); } catch (e) { /* ignore */ }
     paintThemeButton();
+    paintMeta();
   }
 
   /* ---------- nav ---------- */
@@ -92,6 +97,7 @@
     var themeBtn = document.getElementById('theme-btn');
     if (themeBtn) { themeBtn.addEventListener('click', toggleTheme); }
     paintThemeButton();
+    paintMeta();
     var year = document.getElementById('year');
     if (year) { year.textContent = String(new Date().getFullYear()); }
   }
