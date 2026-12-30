@@ -86,17 +86,17 @@ def header(prefix):
     return f"""<a class="skip" href="#main">تخطى إلى المحتوى</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="{prefix}/index.html" aria-label="MB CodeLab — الرئيسية">
+    <a class="brand" href="{prefix}index.html" aria-label="MB CodeLab — الرئيسية">
       <span class="brand-mark" aria-hidden="true">MB</span>
       <span><span>MB CodeLab</span><small>تطبيقات محمد بدر</small></span>
     </a>
     <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="nav" id="nav" aria-label="التنقل">
-        <a href="{prefix}/index.html">الرئيسية</a>
-        <a href="{prefix}/apps.html" aria-current="page">التطبيقات</a>
-        <a href="{prefix}/install.html">التثبيت</a>
-        <a href="{prefix}/privacy.html">الخصوصية</a>
-        <a href="{prefix}/developer.html">المطور</a>
+        <a href="{prefix}index.html">الرئيسية</a>
+        <a href="{prefix}apps.html" aria-current="page">التطبيقات</a>
+        <a href="{prefix}install.html">التثبيت</a>
+        <a href="{prefix}privacy.html">الخصوصية</a>
+        <a href="{prefix}developer.html">المطور</a>
     </nav>
     <button class="icon-btn theme-btn" id="theme-btn" type="button" aria-label="الوضع الفاتح" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.5 6.5 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg></button>
   </div>
@@ -108,17 +108,17 @@ def footer(prefix):
   <div class="container">
     <div class="footer-inner">
       <div>
-        <a class="brand" href="{prefix}/index.html">
+        <a class="brand" href="{prefix}index.html">
           <span class="brand-mark" aria-hidden="true">MB</span>
           <span><span>MB CodeLab</span><small>تطبيقات أندرويد عربية</small></span>
         </a>
         <p class="footer-links mt-14">تطبيقات من تطوير محمد بدر — تحميل مباشر وآمن.</p>
       </div>
       <nav class="footer-links" aria-label="روابط الفوتر">
-        <a href="{prefix}/apps.html">التطبيقات</a>
-        <a href="{prefix}/install.html">طريقة التثبيت</a>
-        <a href="{prefix}/privacy.html">سياسة الخصوصية</a>
-        <a href="{prefix}/developer.html">المطور</a>
+        <a href="{prefix}apps.html">التطبيقات</a>
+        <a href="{prefix}install.html">طريقة التثبيت</a>
+        <a href="{prefix}privacy.html">سياسة الخصوصية</a>
+        <a href="{prefix}developer.html">المطور</a>
       </nav>
     </div>
     <div class="footer-bottom">
@@ -264,7 +264,7 @@ def app_page(app, data):
     }
     if icon:
         ld["image"] = f"{SITE_BASE}/{icon}"
-    ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    ld_json = json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
     return f"""<!doctype html>
 <html lang="ar" dir="rtl" data-theme="light">
