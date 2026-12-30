@@ -685,6 +685,98 @@
         "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/weather-v1.0.0\/upload-1798552986381-base.apk",
         "fileName": "upload-1798552986381-base.apk"
       }
+    },
+    {
+      "id": "khitma-kids",
+      "name": "الختمة للأطفال",
+      "tagline": "تطبيق إسلاميات لتعليم الاطفال القرآن صوت وصوره",
+      "description": "«الختمة للأطفال» تطبيق إسلاميات لتعليم الاطفال القرآن صوت وصوره",
+      "category": "islamic",
+      "icon": "icon-khitma-kids.png",
+      "package": "com.mohamedbadr.khitma_kids",
+      "minAndroid": "8.0",
+      "version": "1.2.0",
+      "versionCode": 2,
+      "sizeLabel": "44.5 ميجابايت",
+      "sizeBytes": 46691368,
+      "sha256": "4934641646c10f476830ff018a2e6eb94445b141022b56f087ead7331e5e0da1",
+      "updated": "2026-12-30",
+      "order": 9,
+      "featured": false,
+      "features": [
+        "شغل في الخلفية",
+        "تنبيهات",
+        "شغال دايمًا"
+      ],
+      "permissions": [
+        {
+          "name": "android.permission.WAKE_LOCK",
+          "label": "منع النوم",
+          "why": "عشان يخلّي الشاشة صاحية وقت العملية المهمة."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE",
+          "label": "خدمة في الخلفية",
+          "why": "عشان يفضل شغال وانت بتستخدم تطبيقات تانية."
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+          "label": "Foreground service media playback",
+          "why": "التطبيق بيطلب «Foreground service media playback» عشان الوظيفة دي تشتغل صح. لو مش محتاجه تقدر ترفضه من إعدادات الجهاز."
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS",
+          "label": "الإشعارات",
+          "why": "عشان يبعتلك تنبيهات مهمة."
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED",
+          "label": "التشغيل مع الجهاز",
+          "why": "عشان يشتغل تاني لوحده بعد ما الجهاز يرستَر."
+        },
+        {
+          "name": "android.permission.SCHEDULE_EXACT_ALARM",
+          "label": "تنبيهات في وقت محدد",
+          "why": "عشان ينبهك في معاد بالظبط."
+        },
+        {
+          "name": "android.permission.VIBRATE",
+          "label": "الاهتزاز",
+          "why": "عشان ينبهك بهزة."
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE",
+          "label": "حالة الشبكة",
+          "why": "عشان يعرف لو النت شغال قبل ما يحاول يتصل."
+        }
+      ],
+      "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-30",
+          "notes": [
+            "أول إصدار على الموقع"
+          ]
+        }
+      ],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "tag": "khitma-kids-v1.2.0",
+          "sizeBytes": 46691368,
+          "sizeLabel": "44.5 ميجابايت",
+          "sha256": "4934641646c10f476830ff018a2e6eb94445b141022b56f087ead7331e5e0da1",
+          "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/khitma-kids-v1.2.0\/upload-1798625535807-base.apk",
+          "fileName": "upload-1798625535807-base.apk",
+          "date": "2026-12-30",
+          "minAndroid": "8.0"
+        }
+      ],
+      "download": {
+        "url": "https:\/\/github.com\/mohamedhelmybadr5-maker\/mb-codelab\/releases\/download\/khitma-kids-v1.2.0\/upload-1798625535807-base.apk",
+        "fileName": "upload-1798625535807-base.apk"
+      }
     }
   ],
   "hidden": []
